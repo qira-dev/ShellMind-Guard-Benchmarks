@@ -8,12 +8,12 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | :--- | :--- |
 | **Engine Version** | `ShellMind Guard v3.0.9` (`177` rules) |
 | **Binary SHA256** | `d833e7dbbdc7d2ab1d41604c389288f2dbb9b6d95cc219f90393d6d10ed65ea8` |
-| **Progress** | **757 / 1,015 (74.6%)** — `757` completed, `0` errors/timeouts, `258` pending |
-| **Total Source Files Scanned** | **201,983** (`1,180,170` symbols, `3,016,348` graph edges) |
-| **Cumulative Scan Time** | **2487.72 s** |
-| **Total Findings (All Severities)** | **15,311** (`CRITICAL`: 3,116, `HIGH`: 8,628, `MEDIUM`: 3,274, `LOW`: 293, `INFO`: 0) |
-| **Zero-Finding Targets** | **233** / `757` completed |
-| **Last Updated** | `2026-12-04 22:00 UTC` |
+| **Progress** | **827 / 1,015 (81.5%)** — `827` completed, `0` errors/timeouts, `188` pending |
+| **Total Source Files Scanned** | **226,871** (`1,372,366` symbols, `3,857,434` graph edges) |
+| **Cumulative Scan Time** | **2843.53 s** |
+| **Total Findings (All Severities)** | **19,607** (`CRITICAL`: 3,849, `HIGH`: 11,902, `MEDIUM`: 3,563, `LOW`: 293, `INFO`: 0) |
+| **Zero-Finding Targets** | **248** / `827` completed |
+| **Last Updated** | `2026-12-04 22:13 UTC` |
 
 ## Domain Overview (`D01`–`D11`)
 
@@ -26,7 +26,7 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | `D05` | AI, LLM, ML & MCP Security | 91 | 91/91 | 34,633 | 1,194 | 26 | [INDEX](./reports/d05-ai-llm-ml-mcp/INDEX.md) |
 | `D06` | Cryptography & Post-Quantum | 74 | 74/74 | 13,179 | 2,795 | 30 | [INDEX](./reports/d06-crypto-pqc/INDEX.md) |
 | `D07` | Hardcoded Leak Detection | 60 | 60/60 | 12,818 | 1,464 | 28 | [INDEX](./reports/d07-leak-detection/INDEX.md) |
-| `D08` | Hardware, Firmware & Embedded | 70 | 0/70 | 0 | 0 | 0 | [INDEX](./reports/d08-hardware-firmware-embedded/INDEX.md) |
+| `D08` | Hardware, Firmware & Embedded | 70 | 70/70 | 24,888 | 4,296 | 15 | [INDEX](./reports/d08-hardware-firmware-embedded/INDEX.md) |
 | `D09` | API: GraphQL, gRPC & WebSocket | 70 | 0/70 | 0 | 0 | 0 | [INDEX](./reports/d09-api-graphql-grpc-ws/INDEX.md) |
 | `D10` | Mobile: Android, iOS & Flutter | 60 | 0/60 | 0 | 0 | 0 | [INDEX](./reports/d10-mobile-android-ios-flutter/INDEX.md) |
 | `D11` | Live DAST, Network, TLS & Proxy | 58 | 0/58 | 0 | 0 | 0 | [INDEX](./reports/d11-live-dast-tls/INDEX.md) |
@@ -48,7 +48,7 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | `B11` | `D05` — AI, LLM, ML & MCP Security | 2/2 | `static` | 45 | 45/45 | Done (45/45 ok) |
 | `B12` | `D06` — Cryptography & Post-Quantum | 1/1 | `static` | 74 | 74/74 | Done (74/74 ok) |
 | `B13` | `D07` — Hardcoded Leak Detection | 1/1 | `static` | 60 | 60/60 | Done (60/60 ok) |
-| `B14` | `D08` — Hardware, Firmware & Embedded | 1/1 | `static` | 70 | 0/70 | Pending |
+| `B14` | `D08` — Hardware, Firmware & Embedded | 1/1 | `static` | 70 | 70/70 | Done (70/70 ok) |
 | `B15` | `D09` — API: GraphQL, gRPC & WebSocket | 1/1 | `static` | 70 | 0/70 | Pending |
 | `B16` | `D10` — Mobile: Android, iOS & Flutter | 1/1 | `static` | 60 | 0/60 | Pending |
 | `B17` | `D11` — Live DAST, Network, TLS & Proxy | 1/1 | `live` | 58 | 0/58 | Pending |
@@ -57,26 +57,26 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 
 | Rule ID | Total Count |
 | :--- | :---: |
-| `SMG-MEM-BOUNDS` | 5,519 |
-| `SMG-ENG-LEAK` | 1,008 |
+| `SMG-MEM-BOUNDS` | 7,569 |
+| `SMG-ENG-LEAK` | 1,330 |
 | `SMG-SEC-APIKEY` | 967 |
-| `SMG-ENG-DEADLOCK` | 914 |
-| `SMG-CICD-002` | 680 |
+| `SMG-ENG-DEADLOCK` | 941 |
+| `SMG-ENG-INT` | 872 |
+| `SMG-HW-STACK` | 858 |
+| `SMG-CICD-002` | 690 |
 | `SMG-WEB3-SOLANA` | 466 |
-| `SMG-ENG-INT` | 465 |
 | `SMG-CSRF-001` | 446 |
-| `SMG-FE-ERR` | 316 |
-| `SMG-DEP-001` | 306 |
+| `SMG-FE-ERR` | 321 |
+| `SMG-DEP-001` | 316 |
+| `SMG-PATH-001` | 301 |
 | `SMG-AUTH-001` | 284 |
-| `SMG-PATH-001` | 246 |
+| `SMG-HW-LINKER` | 243 |
+| `SMG-CRYPTO-001` | 221 |
 | `SMG-XSS-001` | 214 |
-| `SMG-CRYPTO-001` | 206 |
 | `SMG-SEC-AWS` | 202 |
 | `SMG-SOL-ARBITRARY-CPI` | 194 |
-| `SMG-CFG-DOCKER` | 156 |
+| `SMG-CFG-DOCKER` | 159 |
 | `SMG-WEB3-ACCESS` | 148 |
-| `SMG-AI-PICKLE-RCE` | 142 |
-| `SMG-CFG-CRYPTO` | 137 |
 
 ## Methodology & Responsible Disclosure
 
