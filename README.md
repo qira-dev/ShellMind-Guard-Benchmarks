@@ -8,12 +8,12 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | :--- | :--- |
 | **Engine Version** | `ShellMind Guard v3.0.9` (`177` rules) |
 | **Binary SHA256** | `d833e7dbbdc7d2ab1d41604c389288f2dbb9b6d95cc219f90393d6d10ed65ea8` |
-| **Progress** | **532 / 1,015 (52.4%)** — `532` completed, `0` errors/timeouts, `483` pending |
-| **Total Source Files Scanned** | **141,353** (`753,522` symbols, `2,370,336` graph edges) |
-| **Cumulative Scan Time** | **1610.48 s** |
-| **Total Findings (All Severities)** | **9,858** (`CRITICAL`: 2,483, `HIGH`: 5,532, `MEDIUM`: 1,690, `LOW`: 153, `INFO`: 0) |
-| **Zero-Finding Targets** | **149** / `532` completed |
-| **Last Updated** | `2026-12-04 21:25 UTC` |
+| **Progress** | **578 / 1,015 (56.9%)** — `578` completed, `0` errors/timeouts, `437` pending |
+| **Total Source Files Scanned** | **168,233** (`948,988` symbols, `2,638,937` graph edges) |
+| **Cumulative Scan Time** | **1978.57 s** |
+| **Total Findings (All Severities)** | **10,680** (`CRITICAL`: 2,657, `HIGH`: 5,952, `MEDIUM`: 1,807, `LOW`: 264, `INFO`: 0) |
+| **Zero-Finding Targets** | **160** / `578` completed |
+| **Last Updated** | `2026-12-04 21:37 UTC` |
 
 ## Domain Overview (`D01`–`D11`)
 
@@ -23,7 +23,7 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | `D02` | Cloud, IaC, K8s, CI/CD & Supply Chain | 122 | 122/122 | 26,621 | 803 | 41 | [INDEX](./reports/d02-cloud-iac-supply-chain/INDEX.md) |
 | `D03` | Web3 / Smart Contracts | 112 | 112/112 | 13,289 | 1,193 | 35 | [INDEX](./reports/d03-web3-smart-contracts/INDEX.md) |
 | `D04` | Memory, Systems & Formal Core | 112 | 112/112 | 26,427 | 4,940 | 17 | [INDEX](./reports/d04-memory-systems-formal/INDEX.md) |
-| `D05` | AI, LLM, ML & MCP Security | 91 | 0/91 | 0 | 0 | 0 | [INDEX](./reports/d05-ai-llm-ml-mcp/INDEX.md) |
+| `D05` | AI, LLM, ML & MCP Security | 91 | 46/91 | 26,880 | 822 | 11 | [INDEX](./reports/d05-ai-llm-ml-mcp/INDEX.md) |
 | `D06` | Cryptography & Post-Quantum | 74 | 0/74 | 0 | 0 | 0 | [INDEX](./reports/d06-crypto-pqc/INDEX.md) |
 | `D07` | Hardcoded Leak Detection | 60 | 0/60 | 0 | 0 | 0 | [INDEX](./reports/d07-leak-detection/INDEX.md) |
 | `D08` | Hardware, Firmware & Embedded | 70 | 0/70 | 0 | 0 | 0 | [INDEX](./reports/d08-hardware-firmware-embedded/INDEX.md) |
@@ -44,7 +44,7 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | `B07` | `D03` — Web3 / Smart Contracts | 2/2 | `static` | 56 | 56/56 | Done (56/56 ok) |
 | `B08` | `D04` — Memory, Systems & Formal Core | 1/2 | `static` | 56 | 56/56 | Done (56/56 ok) |
 | `B09` | `D04` — Memory, Systems & Formal Core | 2/2 | `static` | 56 | 56/56 | Done (56/56 ok) |
-| `B10` | `D05` — AI, LLM, ML & MCP Security | 1/2 | `static` | 46 | 0/46 | Pending |
+| `B10` | `D05` — AI, LLM, ML & MCP Security | 1/2 | `static` | 46 | 46/46 | Done (46/46 ok) |
 | `B11` | `D05` — AI, LLM, ML & MCP Security | 2/2 | `static` | 45 | 0/45 | Pending |
 | `B12` | `D06` — Cryptography & Post-Quantum | 1/1 | `static` | 74 | 0/74 | Pending |
 | `B13` | `D07` — Hardcoded Leak Detection | 1/1 | `static` | 60 | 0/60 | Pending |
@@ -57,26 +57,26 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 
 | Rule ID | Total Count |
 | :--- | :---: |
-| `SMG-MEM-BOUNDS` | 3,042 |
-| `SMG-ENG-LEAK` | 794 |
-| `SMG-ENG-DEADLOCK` | 782 |
-| `SMG-CICD-002` | 542 |
+| `SMG-MEM-BOUNDS` | 3,169 |
+| `SMG-ENG-LEAK` | 819 |
+| `SMG-ENG-DEADLOCK` | 799 |
+| `SMG-CICD-002` | 579 |
 | `SMG-WEB3-SOLANA` | 466 |
-| `SMG-CSRF-001` | 418 |
-| `SMG-ENG-INT` | 334 |
-| `SMG-DEP-001` | 258 |
-| `SMG-PATH-001` | 206 |
-| `SMG-XSS-001` | 205 |
+| `SMG-CSRF-001` | 435 |
+| `SMG-ENG-INT` | 369 |
+| `SMG-FE-ERR` | 291 |
+| `SMG-AUTH-001` | 276 |
+| `SMG-DEP-001` | 269 |
+| `SMG-PATH-001` | 232 |
+| `SMG-XSS-001` | 213 |
 | `SMG-SOL-ARBITRARY-CPI` | 194 |
-| `SMG-FE-ERR` | 192 |
-| `SMG-AUTH-001` | 189 |
-| `SMG-CRYPTO-001` | 163 |
+| `SMG-CRYPTO-001` | 186 |
 | `SMG-WEB3-ACCESS` | 148 |
-| `SMG-CFG-DOCKER` | 138 |
+| `SMG-CFG-DOCKER` | 141 |
 | `SMG-K8S-001` | 127 |
-| `SMG-CFG-CRYPTO` | 101 |
-| `SMG-CMDI-001` | 99 |
-| `SMG-SSRF-001` | 95 |
+| `SMG-CFG-CRYPTO` | 119 |
+| `SMG-AI-PICKLE-RCE` | 110 |
+| `SMG-SSRF-001` | 109 |
 
 ## Methodology & Responsible Disclosure
 
