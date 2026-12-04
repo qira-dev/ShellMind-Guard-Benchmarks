@@ -1,0 +1,17 @@
+{
+  "engine_version": "v3.0.9",
+  "binary_sha256": "d833e7dbbdc7d2ab1d41604c389288f2dbb9b6d95cc219f90393d6d10ed65ea8",
+  "updated_utc": "2026-12-04 19:36 UTC",
+  "total_targets": 1015,
+  "completed_ok": 0,
+  "completed_err": 0,
+  "pending": 1015,
+  "total_files_scanned": 0,
+  "total_symbols": 0,
+  "total_edges": 0,
+  "total_duration_ms": 0,
+  "total_findings": 0,
+  "zero_finding_targets": 0,
+  "by_severity": {},
+  "top_rules": {}
+}

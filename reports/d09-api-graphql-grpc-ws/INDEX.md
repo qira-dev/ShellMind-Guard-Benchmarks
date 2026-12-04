@@ -1,0 +1,79 @@
+# D09 — API: GraphQL, gRPC & WebSocket
+
+- **Engine:** ShellMind Guard `v3.0.9`
+- **Progress:** 0 / 70 (`0` ok, `0` failed/timeout)
+- **Files Scanned:** 0 | **Total Findings:** 0 | **Zero-Finding Targets:** 0
+- **Updated:** 2026-12-04 19:36 UTC
+
+| ID | Batch | Target | Commit | Files | Time | Findings | Report |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| `BM-0828` | `B15` | `OWASP/crAPI` | `-` | - | - | pending | - |
+| `BM-0829` | `B15` | `dolevf/Damn-Vulnerable-GraphQL-Application` | `-` | - | - | pending | - |
+| `BM-0830` | `B15` | `erev0s/VAmPI` | `-` | - | - | pending | - |
+| `BM-0831` | `B15` | `roottusk/vapi` | `-` | - | - | pending | - |
+| `BM-0832` | `B15` | `apollographql/apollo-server` | `-` | - | - | pending | - |
+| `BM-0833` | `B15` | `async-graphql/async-graphql` | `-` | - | - | pending | - |
+| `BM-0834` | `B15` | `hyperium/tonic` | `-` | - | - | pending | - |
+| `BM-0835` | `B15` | `grpc/grpc-go` | `-` | - | - | pending | - |
+| `BM-0836` | `B15` | `websockets/ws` | `-` | - | - | pending | - |
+| `BM-0837` | `B15` | `hasura/graphql-engine` | `-` | - | - | pending | - |
+| `BM-0838` | `B15` | `Kong/kong` | `-` | - | - | pending | - |
+| `BM-0839` | `B15` | `traefik/traefik` | `-` | - | - | pending | - |
+| `BM-0840` | `B15` | `apache/apisix` | `-` | - | - | pending | - |
+| `BM-0841` | `B15` | `wundergraph/graphql-go-tools` | `-` | - | - | pending | - |
+| `BM-0842` | `B15` | `99designs/gqlgen` | `-` | - | - | pending | - |
+| `BM-0843` | `B15` | `strawberry-graphql/strawberry` | `-` | - | - | pending | - |
+| `BM-0844` | `B15` | `connectrpc/connect-go` | `-` | - | - | pending | - |
+| `BM-0845` | `B15` | `socketio/socket.io` | `-` | - | - | pending | - |
+| `BM-0846` | `B15` | `centrifugal/centrifugo` | `-` | - | - | pending | - |
+| `BM-0847` | `B15` | `graphql-java/graphql-java` | `-` | - | - | pending | - |
+| `BM-0848` | `B15` | `graphql/graphql-js` | `-` | - | - | pending | - |
+| `BM-0849` | `B15` | `apollographql/router` | `-` | - | - | pending | - |
+| `BM-0850` | `B15` | `urql-graphql/urql` | `-` | - | - | pending | - |
+| `BM-0851` | `B15` | `ChilliCream/graphql-platform` | `-` | - | - | pending | - |
+| `BM-0852` | `B15` | `Netflix/dgs-framework` | `-` | - | - | pending | - |
+| `BM-0853` | `B15` | `grpc/grpc` | `-` | - | - | pending | - |
+| `BM-0854` | `B15` | `grpc/grpc-java` | `-` | - | - | pending | - |
+| `BM-0855` | `B15` | `grpc-ecosystem/grpc-gateway` | `-` | - | - | pending | - |
+| `BM-0856` | `B15` | `bufbuild/buf` | `-` | - | - | pending | - |
+| `BM-0857` | `B15` | `gorilla/websocket` | `-` | - | - | pending | - |
+| `BM-0858` | `B15` | `uNetworking/uWebSockets` | `-` | - | - | pending | - |
+| `BM-0859` | `B15` | `snapview/tokio-tungstenite` | `-` | - | - | pending | - |
+| `BM-0860` | `B15` | `livekit/livekit` | `-` | - | - | pending | - |
+| `BM-0861` | `B15` | `dunglas/mercure` | `-` | - | - | pending | - |
+| `BM-0862` | `B15` | `graphql-python/graphene` | `-` | - | - | pending | - |
+| `BM-0863` | `B15` | `graphql-dotnet/graphql-dotnet` | `-` | - | - | pending | - |
+| `BM-0864` | `B15` | `rmosolgo/graphql-ruby` | `-` | - | - | pending | - |
+| `BM-0865` | `B15` | `webonyx/graphql-php` | `-` | - | - | pending | - |
+| `BM-0866` | `B15` | `graphql-hive/graphql-yoga` | `-` | - | - | pending | - |
+| `BM-0867` | `B15` | `mercurius-js/mercurius` | `-` | - | - | pending | - |
+| `BM-0868` | `B15` | `graphql/graphiql` | `-` | - | - | pending | - |
+| `BM-0869` | `B15` | `grpc/grpc-node` | `-` | - | - | pending | - |
+| `BM-0870` | `B15` | `grpc/grpc-dotnet` | `-` | - | - | pending | - |
+| `BM-0871` | `B15` | `connectrpc/connect-es` | `-` | - | - | pending | - |
+| `BM-0872` | `B15` | `fullstorydev/grpcurl` | `-` | - | - | pending | - |
+| `BM-0873` | `B15` | `emqx/emqx` | `-` | - | - | pending | - |
+| `BM-0874` | `B15` | `mochi-mqtt/server` | `-` | - | - | pending | - |
+| `BM-0875` | `B15` | `coder/websocket` | `-` | - | - | pending | - |
+| `BM-0876` | `B15` | `gobwas/ws` | `-` | - | - | pending | - |
+| `BM-0877` | `B15` | `python-websockets/websockets` | `-` | - | - | pending | - |
+| `BM-0878` | `B15` | `pion/webrtc` | `-` | - | - | pending | - |
+| `BM-0879` | `B15` | `centrifugal/centrifuge` | `-` | - | - | pending | - |
+| `BM-0880` | `B15` | `OAI/OpenAPI-Specification` | `-` | - | - | pending | - |
+| `BM-0881` | `B15` | `swagger-api/swagger-ui` | `-` | - | - | pending | - |
+| `BM-0882` | `B15` | `Redocly/redoc` | `-` | - | - | pending | - |
+| `BM-0883` | `B15` | `stoplightio/spectral` | `-` | - | - | pending | - |
+| `BM-0884` | `B15` | `asyncapi/parser-js` | `-` | - | - | pending | - |
+| `BM-0885` | `B15` | `graphql-go/graphql` | `-` | - | - | pending | - |
+| `BM-0886` | `B15` | `vektah/gqlparser` | `-` | - | - | pending | - |
+| `BM-0887` | `B15` | `graphql-rust/juniper` | `-` | - | - | pending | - |
+| `BM-0888` | `B15` | `apollographql/federation` | `-` | - | - | pending | - |
+| `BM-0889` | `B15` | `absinthe-graphql/absinthe` | `-` | - | - | pending | - |
+| `BM-0890` | `B15` | `tower-rs/tower-http` | `-` | - | - | pending | - |
+| `BM-0891` | `B15` | `seanmonstar/reqwest` | `-` | - | - | pending | - |
+| `BM-0892` | `B15` | `go-resty/resty` | `-` | - | - | pending | - |
+| `BM-0893` | `B15` | `imroc/req` | `-` | - | - | pending | - |
+| `BM-0894` | `B15` | `encode/httpx` | `-` | - | - | pending | - |
+| `BM-0895` | `B15` | `urllib3/urllib3` | `-` | - | - | pending | - |
+| `BM-0896` | `B15` | `psf/requests` | `-` | - | - | pending | - |
+| `BM-0897` | `B15` | `axios/axios` | `-` | - | - | pending | - |

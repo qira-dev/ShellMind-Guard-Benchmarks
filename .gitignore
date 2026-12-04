@@ -1,0 +1,7 @@
+# Local scratch & logs (never committed)
+logs/
+tmp/
+*.log
+__pycache__/
+*.pyc
+.DS_Store

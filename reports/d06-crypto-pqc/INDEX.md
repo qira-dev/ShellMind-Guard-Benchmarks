@@ -1,0 +1,83 @@
+# D06 — Cryptography & Post-Quantum
+
+- **Engine:** ShellMind Guard `v3.0.9`
+- **Progress:** 0 / 74 (`0` ok, `0` failed/timeout)
+- **Files Scanned:** 0 | **Total Findings:** 0 | **Zero-Finding Targets:** 0
+- **Updated:** 2026-12-04 19:36 UTC
+
+| ID | Batch | Target | Commit | Files | Time | Findings | Report |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| `BM-0624` | `B12` | `C2SP/wycheproof` | `-` | - | - | pending | - |
+| `BM-0625` | `B12` | `chromium/badssl.com` | `-` | - | - | pending | - |
+| `BM-0626` | `B12` | `mozilla/ssl-config-generator` | `-` | - | - | pending | - |
+| `BM-0627` | `B12` | `testssl/testssl.sh` | `-` | - | - | pending | - |
+| `BM-0628` | `B12` | `open-quantum-safe/liboqs` | `-` | - | - | pending | - |
+| `BM-0629` | `B12` | `google/boringssl` | `-` | - | - | pending | - |
+| `BM-0630` | `B12` | `rustls/rustls` | `-` | - | - | pending | - |
+| `BM-0631` | `B12` | `RustCrypto/hashes` | `-` | - | - | pending | - |
+| `BM-0632` | `B12` | `RustCrypto/signatures` | `-` | - | - | pending | - |
+| `BM-0633` | `B12` | `jedisct1/libsodium` | `-` | - | - | pending | - |
+| `BM-0634` | `B12` | `FiloSottile/age` | `-` | - | - | pending | - |
+| `BM-0635` | `B12` | `pq-crystals/kyber` | `-` | - | - | pending | - |
+| `BM-0636` | `B12` | `wolfSSL/wolfssl` | `-` | - | - | pending | - |
+| `BM-0637` | `B12` | `Mbed-TLS/mbedtls` | `-` | - | - | pending | - |
+| `BM-0638` | `B12` | `gnutls/gnutls` | `-` | - | - | pending | - |
+| `BM-0639` | `B12` | `aws/aws-lc` | `-` | - | - | pending | - |
+| `BM-0640` | `B12` | `cloudflare/circl` | `-` | - | - | pending | - |
+| `BM-0641` | `B12` | `dalek-cryptography/curve25519-dalek` | `-` | - | - | pending | - |
+| `BM-0642` | `B12` | `signalapp/libsignal` | `-` | - | - | pending | - |
+| `BM-0643` | `B12` | `zkcrypto/bls12_381` | `-` | - | - | pending | - |
+| `BM-0644` | `B12` | `Consensys/gnark-crypto` | `-` | - | - | pending | - |
+| `BM-0645` | `B12` | `golang/crypto` | `-` | - | - | pending | - |
+| `BM-0646` | `B12` | `pyca/cryptography` | `-` | - | - | pending | - |
+| `BM-0647` | `B12` | `bcgit/bc-java` | `-` | - | - | pending | - |
+| `BM-0648` | `B12` | `libressl/portable` | `-` | - | - | pending | - |
+| `BM-0649` | `B12` | `gpg/libgcrypt` | `-` | - | - | pending | - |
+| `BM-0650` | `B12` | `randombit/botan` | `-` | - | - | pending | - |
+| `BM-0651` | `B12` | `weidai11/cryptopp` | `-` | - | - | pending | - |
+| `BM-0652` | `B12` | `tink-crypto/tink-go` | `-` | - | - | pending | - |
+| `BM-0653` | `B12` | `RustCrypto/AEADs` | `-` | - | - | pending | - |
+| `BM-0654` | `B12` | `RustCrypto/elliptic-curves` | `-` | - | - | pending | - |
+| `BM-0655` | `B12` | `RustCrypto/RSA` | `-` | - | - | pending | - |
+| `BM-0656` | `B12` | `RustCrypto/KEMs` | `-` | - | - | pending | - |
+| `BM-0657` | `B12` | `pq-crystals/dilithium` | `-` | - | - | pending | - |
+| `BM-0658` | `B12` | `open-quantum-safe/oqs-provider` | `-` | - | - | pending | - |
+| `BM-0659` | `B12` | `cloudflare/cfssl` | `-` | - | - | pending | - |
+| `BM-0660` | `B12` | `smallstep/certificates` | `-` | - | - | pending | - |
+| `BM-0661` | `B12` | `letsencrypt/boulder` | `-` | - | - | pending | - |
+| `BM-0662` | `B12` | `aws/s2n-tls` | `-` | - | - | pending | - |
+| `BM-0663` | `B12` | `quictls/openssl` | `-` | - | - | pending | - |
+| `BM-0664` | `B12` | `h2o/picotls` | `-` | - | - | pending | - |
+| `BM-0665` | `B12` | `wolfSSL/wolfssh` | `-` | - | - | pending | - |
+| `BM-0666` | `B12` | `RustCrypto/traits` | `-` | - | - | pending | - |
+| `BM-0667` | `B12` | `RustCrypto/password-hashes` | `-` | - | - | pending | - |
+| `BM-0668` | `B12` | `RustCrypto/formats` | `-` | - | - | pending | - |
+| `BM-0669` | `B12` | `dalek-cryptography/ed25519-dalek` | `-` | - | - | pending | - |
+| `BM-0670` | `B12` | `dalek-cryptography/x25519-dalek` | `-` | - | - | pending | - |
+| `BM-0671` | `B12` | `BLAKE3-team/BLAKE3` | `-` | - | - | pending | - |
+| `BM-0672` | `B12` | `P-H-C/phc-winner-argon2` | `-` | - | - | pending | - |
+| `BM-0673` | `B12` | `open-quantum-safe/liboqs-python` | `-` | - | - | pending | - |
+| `BM-0674` | `B12` | `PQClean/PQClean` | `-` | - | - | pending | - |
+| `BM-0675` | `B12` | `cloudflare/go` | `-` | - | - | pending | - |
+| `BM-0676` | `B12` | `FiloSottile/mkcert` | `-` | - | - | pending | - |
+| `BM-0677` | `B12` | `caddyserver/certmagic` | `-` | - | - | pending | - |
+| `BM-0678` | `B12` | `go-acme/lego` | `-` | - | - | pending | - |
+| `BM-0679` | `B12` | `panva/jose` | `-` | - | - | pending | - |
+| `BM-0680` | `B12` | `RustCrypto/block-ciphers` | `-` | - | - | pending | - |
+| `BM-0681` | `B12` | `RustCrypto/stream-ciphers` | `-` | - | - | pending | - |
+| `BM-0682` | `B12` | `RustCrypto/MACs` | `-` | - | - | pending | - |
+| `BM-0683` | `B12` | `RustCrypto/KDFs` | `-` | - | - | pending | - |
+| `BM-0684` | `B12` | `RustCrypto/utils` | `-` | - | - | pending | - |
+| `BM-0685` | `B12` | `dalek-cryptography/subtle` | `-` | - | - | pending | - |
+| `BM-0686` | `B12` | `orion-rs/orion` | `-` | - | - | pending | - |
+| `BM-0687` | `B12` | `rpgp/rpgp` | `-` | - | - | pending | - |
+| `BM-0688` | `B12` | `ProtonMail/gopenpgp` | `-` | - | - | pending | - |
+| `BM-0689` | `B12` | `google/go-tpm` | `-` | - | - | pending | - |
+| `BM-0690` | `B12` | `tpm2-software/tpm2-tss` | `-` | - | - | pending | - |
+| `BM-0691` | `B12` | `OpenSC/OpenSC` | `-` | - | - | pending | - |
+| `BM-0692` | `B12` | `Yubico/yubihsm-shell` | `-` | - | - | pending | - |
+| `BM-0693` | `B12` | `cloudflare/redoctober` | `-` | - | - | pending | - |
+| `BM-0694` | `B12` | `aws/aws-encryption-sdk-python` | `-` | - | - | pending | - |
+| `BM-0695` | `B12` | `auth0/node-jsonwebtoken` | `-` | - | - | pending | - |
+| `BM-0696` | `B12` | `jpadilla/pyjwt` | `-` | - | - | pending | - |
+| `BM-0697` | `B12` | `golang-jwt/jwt` | `-` | - | - | pending | - |

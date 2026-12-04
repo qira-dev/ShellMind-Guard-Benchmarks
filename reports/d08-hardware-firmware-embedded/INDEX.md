@@ -1,0 +1,79 @@
+# D08 — Hardware, Firmware & Embedded
+
+- **Engine:** ShellMind Guard `v3.0.9`
+- **Progress:** 0 / 70 (`0` ok, `0` failed/timeout)
+- **Files Scanned:** 0 | **Total Findings:** 0 | **Zero-Finding Targets:** 0
+- **Updated:** 2026-12-04 19:36 UTC
+
+| ID | Batch | Target | Commit | Files | Time | Findings | Report |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| `BM-0758` | `B14` | `OWASP/IoTGoat` | `-` | - | - | pending | - |
+| `BM-0759` | `B14` | `RIOT-OS/RIOT` | `-` | - | - | pending | - |
+| `BM-0760` | `B14` | `espressif/esp-idf` | `-` | - | - | pending | - |
+| `BM-0761` | `B14` | `zephyrproject-rtos/zephyr` | `-` | - | - | pending | - |
+| `BM-0762` | `B14` | `FreeRTOS/FreeRTOS-Kernel` | `-` | - | - | pending | - |
+| `BM-0763` | `B14` | `u-boot/u-boot` | `-` | - | - | pending | - |
+| `BM-0764` | `B14` | `tock/tock` | `-` | - | - | pending | - |
+| `BM-0765` | `B14` | `embassy-rs/embassy` | `-` | - | - | pending | - |
+| `BM-0766` | `B14` | `raspberrypi/pico-sdk` | `-` | - | - | pending | - |
+| `BM-0767` | `B14` | `ARM-software/arm-trusted-firmware` | `-` | - | - | pending | - |
+| `BM-0768` | `B14` | `torvalds/linux` | `-` | - | - | pending | - |
+| `BM-0769` | `B14` | `coreboot/coreboot` | `-` | - | - | pending | - |
+| `BM-0770` | `B14` | `tianocore/edk2` | `-` | - | - | pending | - |
+| `BM-0771` | `B14` | `PX4/PX4-Autopilot` | `-` | - | - | pending | - |
+| `BM-0772` | `B14` | `ArduPilot/ardupilot` | `-` | - | - | pending | - |
+| `BM-0773` | `B14` | `apache/nuttx` | `-` | - | - | pending | - |
+| `BM-0774` | `B14` | `contiki-ng/contiki-ng` | `-` | - | - | pending | - |
+| `BM-0775` | `B14` | `oxidecomputer/hubris` | `-` | - | - | pending | - |
+| `BM-0776` | `B14` | `esp-rs/esp-hal` | `-` | - | - | pending | - |
+| `BM-0777` | `B14` | `probe-rs/probe-rs` | `-` | - | - | pending | - |
+| `BM-0778` | `B14` | `mcu-tools/mcuboot` | `-` | - | - | pending | - |
+| `BM-0779` | `B14` | `ARMmbed/mbed-os` | `-` | - | - | pending | - |
+| `BM-0780` | `B14` | `lvgl/lvgl` | `-` | - | - | pending | - |
+| `BM-0781` | `B14` | `micropython/micropython` | `-` | - | - | pending | - |
+| `BM-0782` | `B14` | `adafruit/circuitpython` | `-` | - | - | pending | - |
+| `BM-0783` | `B14` | `betaflight/betaflight` | `-` | - | - | pending | - |
+| `BM-0784` | `B14` | `openwrt/openwrt` | `-` | - | - | pending | - |
+| `BM-0785` | `B14` | `OP-TEE/optee_os` | `-` | - | - | pending | - |
+| `BM-0786` | `B14` | `TrustedFirmware-M/trusted-firmware-m` | `-` | - | - | pending | - |
+| `BM-0787` | `B14` | `riscv-software-src/opensbi` | `-` | - | - | pending | - |
+| `BM-0788` | `B14` | `espressif/arduino-esp32` | `-` | - | - | pending | - |
+| `BM-0789` | `B14` | `zephyrproject-rtos/hal_stm32` | `-` | - | - | pending | - |
+| `BM-0790` | `B14` | `klipper3d/klipper` | `-` | - | - | pending | - |
+| `BM-0791` | `B14` | `qmk/qmk_firmware` | `-` | - | - | pending | - |
+| `BM-0792` | `B14` | `lwip-tcpip/lwip` | `-` | - | - | pending | - |
+| `BM-0793` | `B14` | `cesanta/mongoose` | `-` | - | - | pending | - |
+| `BM-0794` | `B14` | `eclipse-threadx/threadx` | `-` | - | - | pending | - |
+| `BM-0795` | `B14` | `RT-Thread/rt-thread` | `-` | - | - | pending | - |
+| `BM-0796` | `B14` | `ChibiOS/ChibiOS` | `-` | - | - | pending | - |
+| `BM-0797` | `B14` | `MarlinFirmware/Marlin` | `-` | - | - | pending | - |
+| `BM-0798` | `B14` | `esphome/esphome` | `-` | - | - | pending | - |
+| `BM-0799` | `B14` | `arendst/Tasmota` | `-` | - | - | pending | - |
+| `BM-0800` | `B14` | `meshtastic/firmware` | `-` | - | - | pending | - |
+| `BM-0801` | `B14` | `flipperdevices/flipperzero-firmware` | `-` | - | - | pending | - |
+| `BM-0802` | `B14` | `littlefs-project/littlefs` | `-` | - | - | pending | - |
+| `BM-0803` | `B14` | `nanopb/nanopb` | `-` | - | - | pending | - |
+| `BM-0804` | `B14` | `hathach/tinyusb` | `-` | - | - | pending | - |
+| `BM-0805` | `B14` | `bluekitchen/btstack` | `-` | - | - | pending | - |
+| `BM-0806` | `B14` | `openocd-org/openocd` | `-` | - | - | pending | - |
+| `BM-0807` | `B14` | `flashrom/flashrom` | `-` | - | - | pending | - |
+| `BM-0808` | `B14` | `fwupd/fwupd` | `-` | - | - | pending | - |
+| `BM-0809` | `B14` | `rust-embedded/cortex-m` | `-` | - | - | pending | - |
+| `BM-0810` | `B14` | `rust-embedded/embedded-hal` | `-` | - | - | pending | - |
+| `BM-0811` | `B14` | `rtic-rs/rtic` | `-` | - | - | pending | - |
+| `BM-0812` | `B14` | `knurling-rs/defmt` | `-` | - | - | pending | - |
+| `BM-0813` | `B14` | `smoltcp-rs/smoltcp` | `-` | - | - | pending | - |
+| `BM-0814` | `B14` | `tock/libtock-rs` | `-` | - | - | pending | - |
+| `BM-0815` | `B14` | `FreeRTOS/FreeRTOS-Plus-TCP` | `-` | - | - | pending | - |
+| `BM-0816` | `B14` | `ARM-software/CMSIS_5` | `-` | - | - | pending | - |
+| `BM-0817` | `B14` | `nrfconnect/sdk-nrf` | `-` | - | - | pending | - |
+| `BM-0818` | `B14` | `espressif/esp-at` | `-` | - | - | pending | - |
+| `BM-0819` | `B14` | `espressif/esp-matter` | `-` | - | - | pending | - |
+| `BM-0820` | `B14` | `project-chip/connectedhomeip` | `-` | - | - | pending | - |
+| `BM-0821` | `B14` | `greatscottgadgets/hackrf` | `-` | - | - | pending | - |
+| `BM-0822` | `B14` | `Proxmark/proxmark3` | `-` | - | - | pending | - |
+| `BM-0823` | `B14` | `commaai/panda` | `-` | - | - | pending | - |
+| `BM-0824` | `B14` | `ros2/rmw_fastrtps` | `-` | - | - | pending | - |
+| `BM-0825` | `B14` | `tianocore/edk2-platforms` | `-` | - | - | pending | - |
+| `BM-0826` | `B14` | `u-root/u-root` | `-` | - | - | pending | - |
+| `BM-0827` | `B14` | `system76/ec` | `-` | - | - | pending | - |
