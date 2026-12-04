@@ -8,12 +8,12 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | :--- | :--- |
 | **Engine Version** | `ShellMind Guard v3.0.9` (`177` rules) |
 | **Binary SHA256** | `d833e7dbbdc7d2ab1d41604c389288f2dbb9b6d95cc219f90393d6d10ed65ea8` |
-| **Progress** | **827 / 1,015 (81.5%)** — `827` completed, `0` errors/timeouts, `188` pending |
-| **Total Source Files Scanned** | **226,871** (`1,372,366` symbols, `3,857,434` graph edges) |
-| **Cumulative Scan Time** | **2843.53 s** |
-| **Total Findings (All Severities)** | **19,607** (`CRITICAL`: 3,849, `HIGH`: 11,902, `MEDIUM`: 3,563, `LOW`: 293, `INFO`: 0) |
-| **Zero-Finding Targets** | **248** / `827` completed |
-| **Last Updated** | `2026-12-04 22:13 UTC` |
+| **Progress** | **897 / 1,015 (88.4%)** — `897` completed, `0` errors/timeouts, `118` pending |
+| **Total Source Files Scanned** | **236,991** (`1,433,196` symbols, `3,950,784` graph edges) |
+| **Cumulative Scan Time** | **2951.14 s** |
+| **Total Findings (All Severities)** | **20,079** (`CRITICAL`: 3,957, `HIGH`: 12,051, `MEDIUM`: 3,745, `LOW`: 326, `INFO`: 0) |
+| **Zero-Finding Targets** | **288** / `897` completed |
+| **Last Updated** | `2026-12-04 22:20 UTC` |
 
 ## Domain Overview (`D01`–`D11`)
 
@@ -27,7 +27,7 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | `D06` | Cryptography & Post-Quantum | 74 | 74/74 | 13,179 | 2,795 | 30 | [INDEX](./reports/d06-crypto-pqc/INDEX.md) |
 | `D07` | Hardcoded Leak Detection | 60 | 60/60 | 12,818 | 1,464 | 28 | [INDEX](./reports/d07-leak-detection/INDEX.md) |
 | `D08` | Hardware, Firmware & Embedded | 70 | 70/70 | 24,888 | 4,296 | 15 | [INDEX](./reports/d08-hardware-firmware-embedded/INDEX.md) |
-| `D09` | API: GraphQL, gRPC & WebSocket | 70 | 0/70 | 0 | 0 | 0 | [INDEX](./reports/d09-api-graphql-grpc-ws/INDEX.md) |
+| `D09` | API: GraphQL, gRPC & WebSocket | 70 | 70/70 | 10,120 | 472 | 40 | [INDEX](./reports/d09-api-graphql-grpc-ws/INDEX.md) |
 | `D10` | Mobile: Android, iOS & Flutter | 60 | 0/60 | 0 | 0 | 0 | [INDEX](./reports/d10-mobile-android-ios-flutter/INDEX.md) |
 | `D11` | Live DAST, Network, TLS & Proxy | 58 | 0/58 | 0 | 0 | 0 | [INDEX](./reports/d11-live-dast-tls/INDEX.md) |
 
@@ -49,7 +49,7 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | `B12` | `D06` — Cryptography & Post-Quantum | 1/1 | `static` | 74 | 74/74 | Done (74/74 ok) |
 | `B13` | `D07` — Hardcoded Leak Detection | 1/1 | `static` | 60 | 60/60 | Done (60/60 ok) |
 | `B14` | `D08` — Hardware, Firmware & Embedded | 1/1 | `static` | 70 | 70/70 | Done (70/70 ok) |
-| `B15` | `D09` — API: GraphQL, gRPC & WebSocket | 1/1 | `static` | 70 | 0/70 | Pending |
+| `B15` | `D09` — API: GraphQL, gRPC & WebSocket | 1/1 | `static` | 70 | 70/70 | Done (70/70 ok) |
 | `B16` | `D10` — Mobile: Android, iOS & Flutter | 1/1 | `static` | 60 | 0/60 | Pending |
 | `B17` | `D11` — Live DAST, Network, TLS & Proxy | 1/1 | `live` | 58 | 0/58 | Pending |
 
@@ -57,25 +57,25 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 
 | Rule ID | Total Count |
 | :--- | :---: |
-| `SMG-MEM-BOUNDS` | 7,569 |
-| `SMG-ENG-LEAK` | 1,330 |
+| `SMG-MEM-BOUNDS` | 7,573 |
+| `SMG-ENG-LEAK` | 1,338 |
+| `SMG-ENG-DEADLOCK` | 1,050 |
 | `SMG-SEC-APIKEY` | 967 |
-| `SMG-ENG-DEADLOCK` | 941 |
 | `SMG-ENG-INT` | 872 |
 | `SMG-HW-STACK` | 858 |
-| `SMG-CICD-002` | 690 |
+| `SMG-CICD-002` | 811 |
 | `SMG-WEB3-SOLANA` | 466 |
-| `SMG-CSRF-001` | 446 |
-| `SMG-FE-ERR` | 321 |
-| `SMG-DEP-001` | 316 |
-| `SMG-PATH-001` | 301 |
-| `SMG-AUTH-001` | 284 |
+| `SMG-CSRF-001` | 448 |
+| `SMG-DEP-001` | 345 |
+| `SMG-FE-ERR` | 340 |
+| `SMG-PATH-001` | 304 |
+| `SMG-AUTH-001` | 302 |
 | `SMG-HW-LINKER` | 243 |
-| `SMG-CRYPTO-001` | 221 |
-| `SMG-XSS-001` | 214 |
+| `SMG-CRYPTO-001` | 226 |
+| `SMG-XSS-001` | 216 |
 | `SMG-SEC-AWS` | 202 |
 | `SMG-SOL-ARBITRARY-CPI` | 194 |
-| `SMG-CFG-DOCKER` | 159 |
+| `SMG-CFG-DOCKER` | 182 |
 | `SMG-WEB3-ACCESS` | 148 |
 
 ## Methodology & Responsible Disclosure
