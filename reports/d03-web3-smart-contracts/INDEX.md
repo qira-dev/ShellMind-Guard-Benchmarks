@@ -1,9 +1,9 @@
 # D03 — Web3 / Smart Contracts
 
 - **Engine:** ShellMind Guard `v3.0.9`
-- **Progress:** 56 / 112 (`56` ok, `0` failed/timeout)
-- **Files Scanned:** 9,359 | **Total Findings:** 946 | **Zero-Finding Targets:** 12
-- **Updated:** 2026-12-04 21:01 UTC
+- **Progress:** 112 / 112 (`112` ok, `0` failed/timeout)
+- **Files Scanned:** 13,289 | **Total Findings:** 1,193 | **Zero-Finding Targets:** 35
+- **Updated:** 2026-12-04 21:08 UTC
 
 | ID | Batch | Target | Commit | Files | Time | Findings | Report |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -63,59 +63,59 @@
 | `BM-0362` | `B06` | `Kamino-Finance/klend` | `c3258aaa` | 107 | 4.77 s | 21 | [Report](./BM-0362__Kamino-Finance_klend.md) |
 | `BM-0363` | `B06` | `blockworks-foundation/mango-v4` | `ee671d24` | 199 | 4.96 s | 32 | [Report](./BM-0363__blockworks-foundation_mango-v4.md) |
 | `BM-0364` | `B06` | `MystenLabs/deepbookv3` | `3230fcd3` | 21 | 85 ms | 3 | [Report](./BM-0364__MystenLabs_deepbookv3.md) |
-| `BM-0365` | `B07` | `aptos-labs/aptos-ts-sdk` | `-` | - | - | pending | - |
-| `BM-0366` | `B07` | `crytic/building-secure-contracts` | `-` | - | - | pending | - |
-| `BM-0367` | `B07` | `sherlock-protocol/sherlock-v2-core` | `-` | - | - | pending | - |
-| `BM-0368` | `B07` | `aave/aave-v3-periphery` | `-` | - | - | pending | - |
-| `BM-0369` | `B07` | `aave/aave-v3-origin` | `-` | - | - | pending | - |
-| `BM-0370` | `B07` | `Uniswap/v3-periphery` | `-` | - | - | pending | - |
-| `BM-0371` | `B07` | `Uniswap/universal-router` | `-` | - | - | pending | - |
-| `BM-0372` | `B07` | `curvefi/curve-stablecoin` | `-` | - | - | pending | - |
-| `BM-0373` | `B07` | `curvefi/curve-crypto-contract` | `-` | - | - | pending | - |
-| `BM-0374` | `B07` | `sky-ecosystem/dss-allocator` | `-` | - | - | pending | - |
-| `BM-0375` | `B07` | `sparkdotfi/spark-alm-controller` | `-` | - | - | pending | - |
-| `BM-0376` | `B07` | `sushi-labs/sushiswap` | `-` | - | - | pending | - |
-| `BM-0377` | `B07` | `morpho-org/metamorpho` | `-` | - | - | pending | - |
-| `BM-0378` | `B07` | `euler-xyz/ethereum-vault-connector` | `-` | - | - | pending | - |
-| `BM-0379` | `B07` | `velodrome-finance/contracts` | `-` | - | - | pending | - |
-| `BM-0380` | `B07` | `aerodrome-finance/contracts` | `-` | - | - | pending | - |
-| `BM-0381` | `B07` | `across-protocol/contracts` | `-` | - | - | pending | - |
-| `BM-0382` | `B07` | `connext/monorepo` | `-` | - | - | pending | - |
-| `BM-0383` | `B07` | `matter-labs/era-contracts` | `-` | - | - | pending | - |
-| `BM-0384` | `B07` | `scroll-tech/scroll-contracts` | `-` | - | - | pending | - |
-| `BM-0385` | `B07` | `starknet-io/starkgate-contracts` | `-` | - | - | pending | - |
-| `BM-0386` | `B07` | `LFDT-Lineth/lineth-monorepo` | `-` | - | - | pending | - |
-| `BM-0387` | `B07` | `OpenZeppelin/openzeppelin-contracts-upgradeable` | `-` | - | - | pending | - |
-| `BM-0388` | `B07` | `metaplex-foundation/mpl-token-metadata` | `-` | - | - | pending | - |
-| `BM-0389` | `B07` | `metaplex-foundation/mpl-bubblegum` | `-` | - | - | pending | - |
-| `BM-0390` | `B07` | `jup-ag/jupiter-cpi` | `-` | - | - | pending | - |
-| `BM-0391` | `B07` | `0dotxyz/marginfi-v2` | `-` | - | - | pending | - |
-| `BM-0392` | `B07` | `pyth-network/pyth-crosschain` | `-` | - | - | pending | - |
-| `BM-0393` | `B07` | `CetusProtocol/cetus-clmm-interface` | `-` | - | - | pending | - |
-| `BM-0394` | `B07` | `pontem-network/liquidswap` | `-` | - | - | pending | - |
-| `BM-0395` | `B07` | `eth-infinitism/account-abstraction` | `-` | - | - | pending | - |
-| `BM-0396` | `B07` | `bcnmy/scw-contracts` | `-` | - | - | pending | - |
-| `BM-0397` | `B07` | `zerodevapp/kernel` | `-` | - | - | pending | - |
-| `BM-0398` | `B07` | `pimlicolabs/alto` | `-` | - | - | pending | - |
-| `BM-0399` | `B07` | `NomicFoundation/hardhat` | `-` | - | - | pending | - |
-| `BM-0400` | `B07` | `paradigmxyz/reth` | `-` | - | - | pending | - |
-| `BM-0401` | `B07` | `ethereum/go-ethereum` | `-` | - | - | pending | - |
-| `BM-0402` | `B07` | `NethermindEth/nethermind` | `-` | - | - | pending | - |
-| `BM-0403` | `B07` | `besu-eth/besu` | `-` | - | - | pending | - |
-| `BM-0404` | `B07` | `gnosis/gp-v2-contracts` | `-` | - | - | pending | - |
-| `BM-0405` | `B07` | `cowprotocol/services` | `-` | - | - | pending | - |
-| `BM-0406` | `B07` | `1inch/limit-order-protocol` | `-` | - | - | pending | - |
-| `BM-0407` | `B07` | `1inch/fusion-protocol` | `-` | - | - | pending | - |
-| `BM-0408` | `B07` | `dydxprotocol/v4-chain` | `-` | - | - | pending | - |
-| `BM-0409` | `B07` | `cosmos/cosmos-sdk` | `-` | - | - | pending | - |
-| `BM-0410` | `B07` | `lfdt-ibc/ibc-go` | `-` | - | - | pending | - |
-| `BM-0411` | `B07` | `celestiaorg/celestia-app` | `-` | - | - | pending | - |
-| `BM-0412` | `B07` | `solana-foundation/solana-web3.js` | `-` | - | - | pending | - |
-| `BM-0413` | `B07` | `anza-xyz/agave` | `-` | - | - | pending | - |
-| `BM-0414` | `B07` | `switchboard-xyz/solana-sdk` | `-` | - | - | pending | - |
-| `BM-0415` | `B07` | `Squads-Protocol/v4` | `-` | - | - | pending | - |
-| `BM-0416` | `B07` | `tensor-foundation/marketplace` | `-` | - | - | pending | - |
-| `BM-0417` | `B07` | `Ellipsis-Labs/phoenix-v1` | `-` | - | - | pending | - |
-| `BM-0418` | `B07` | `scallop-io/sui-lending-protocol` | `-` | - | - | pending | - |
-| `BM-0419` | `B07` | `move-language/move` | `-` | - | - | pending | - |
-| `BM-0420` | `B07` | `SunWeb3Sec/DeFiVulnLabs` | `-` | - | - | pending | - |
+| `BM-0365` | `B07` | `aptos-labs/aptos-ts-sdk` | `e59783b5` | 0 | 16 ms | 0 | [Report](./BM-0365__aptos-labs_aptos-ts-sdk.md) |
+| `BM-0366` | `B07` | `crytic/building-secure-contracts` | `0e679905` | 7 | 299 ms | 0 | [Report](./BM-0366__crytic_building-secure-contracts.md) |
+| `BM-0367` | `B07` | `sherlock-protocol/sherlock-v2-core` | `6d0ad29b` | 79 | 544 ms | 5 | [Report](./BM-0367__sherlock-protocol_sherlock-v2-core.md) |
+| `BM-0368` | `B07` | `aave/aave-v3-periphery` | `8bb24936` | 57 | 1.78 s | 3 | [Report](./BM-0368__aave_aave-v3-periphery.md) |
+| `BM-0369` | `B07` | `aave/aave-v3-origin` | `5c2eb37f` | 195 | 595 ms | 6 | [Report](./BM-0369__aave_aave-v3-origin.md) |
+| `BM-0370` | `B07` | `Uniswap/v3-periphery` | `24ccf014` | 77 | 239 ms | 7 | [Report](./BM-0370__Uniswap_v3-periphery.md) |
+| `BM-0371` | `B07` | `Uniswap/universal-router` | `3be05ae0` | 32 | 207 ms | 1 | [Report](./BM-0371__Uniswap_universal-router.md) |
+| `BM-0372` | `B07` | `curvefi/curve-stablecoin` | `b3ec5b7d` | 0 | 25 ms | 0 | [Report](./BM-0372__curvefi_curve-stablecoin.md) |
+| `BM-0373` | `B07` | `curvefi/curve-crypto-contract` | `d7d04cd9` | 0 | 23 ms | 0 | [Report](./BM-0373__curvefi_curve-crypto-contract.md) |
+| `BM-0374` | `B07` | `sky-ecosystem/dss-allocator` | `6e99d873` | 17 | 119 ms | 1 | [Report](./BM-0374__sky-ecosystem_dss-allocator.md) |
+| `BM-0375` | `B07` | `sparkdotfi/spark-alm-controller` | `9c7dffe3` | 23 | 295 ms | 0 | [Report](./BM-0375__sparkdotfi_spark-alm-controller.md) |
+| `BM-0376` | `B07` | `sushi-labs/sushiswap` | `e3fc5f11` | 0 | 16 ms | 0 | [Report](./BM-0376__sushi-labs_sushiswap.md) |
+| `BM-0377` | `B07` | `morpho-org/metamorpho` | `61fb1561` | 20 | 2.83 s | 1 | [Report](./BM-0377__morpho-org_metamorpho.md) |
+| `BM-0378` | `B07` | `euler-xyz/ethereum-vault-connector` | `20e22a97` | 10 | 122 ms | 0 | [Report](./BM-0378__euler-xyz_ethereum-vault-connector.md) |
+| `BM-0379` | `B07` | `velodrome-finance/contracts` | `b3065d8b` | 75 | 541 ms | 9 | [Report](./BM-0379__velodrome-finance_contracts.md) |
+| `BM-0380` | `B07` | `aerodrome-finance/contracts` | `1ba30815` | 62 | 646 ms | 10 | [Report](./BM-0380__aerodrome-finance_contracts.md) |
+| `BM-0381` | `B07` | `across-protocol/contracts` | `8133bbfd` | 197 | 621 ms | 13 | [Report](./BM-0381__across-protocol_contracts.md) |
+| `BM-0382` | `B07` | `connext/monorepo` | `7758e620` | 45 | 447 ms | 2 | [Report](./BM-0382__connext_monorepo.md) |
+| `BM-0383` | `B07` | `matter-labs/era-contracts` | `dff4535d` | 355 | 1.17 s | 3 | [Report](./BM-0383__matter-labs_era-contracts.md) |
+| `BM-0384` | `B07` | `scroll-tech/scroll-contracts` | `34e1e803` | 59 | 1.32 s | 1 | [Report](./BM-0384__scroll-tech_scroll-contracts.md) |
+| `BM-0385` | `B07` | `starknet-io/starkgate-contracts` | `07e11c39` | 27 | 244 ms | 0 | [Report](./BM-0385__starknet-io_starkgate-contracts.md) |
+| `BM-0386` | `B07` | `LFDT-Lineth/lineth-monorepo` | `274470ad` | 198 | 1.14 s | 2 | [Report](./BM-0386__LFDT-Lineth_lineth-monorepo.md) |
+| `BM-0387` | `B07` | `OpenZeppelin/openzeppelin-contracts-upgradeable` | `cfca162b` | 9 | 89 ms | 1 | [Report](./BM-0387__OpenZeppelin_openzeppelin-contracts-upgradeable.md) |
+| `BM-0388` | `B07` | `metaplex-foundation/mpl-token-metadata` | `7ce760f9` | 113 | 2.51 s | 6 | [Report](./BM-0388__metaplex-foundation_mpl-token-metadata.md) |
+| `BM-0389` | `B07` | `metaplex-foundation/mpl-bubblegum` | `2fe6575c` | 38 | 979 ms | 9 | [Report](./BM-0389__metaplex-foundation_mpl-bubblegum.md) |
+| `BM-0390` | `B07` | `jup-ag/jupiter-cpi` | `12bc5f67` | 1 | 107 ms | 0 | [Report](./BM-0390__jup-ag_jupiter-cpi.md) |
+| `BM-0391` | `B07` | `0dotxyz/marginfi-v2` | `eaec844c` | 139 | 5.22 s | 29 | [Report](./BM-0391__0dotxyz_marginfi-v2.md) |
+| `BM-0392` | `B07` | `pyth-network/pyth-crosschain` | `511def93` | 130 | 1.22 s | 17 | [Report](./BM-0392__pyth-network_pyth-crosschain.md) |
+| `BM-0393` | `B07` | `CetusProtocol/cetus-clmm-interface` | `cdc396e8` | 65 | 120 ms | 11 | [Report](./BM-0393__CetusProtocol_cetus-clmm-interface.md) |
+| `BM-0394` | `B07` | `pontem-network/liquidswap` | `1c5afd0c` | 18 | 70 ms | 2 | [Report](./BM-0394__pontem-network_liquidswap.md) |
+| `BM-0395` | `B07` | `eth-infinitism/account-abstraction` | `1c6b669d` | 58 | 1.72 s | 1 | [Report](./BM-0395__eth-infinitism_account-abstraction.md) |
+| `BM-0396` | `B07` | `bcnmy/scw-contracts` | `d3a2ee85` | 68 | 220 ms | 8 | [Report](./BM-0396__bcnmy_scw-contracts.md) |
+| `BM-0397` | `B07` | `zerodevapp/kernel` | `c960b42d` | 165 | 2.23 s | 2 | [Report](./BM-0397__zerodevapp_kernel.md) |
+| `BM-0398` | `B07` | `pimlicolabs/alto` | `2fef849b` | 180 | 2.72 s | 9 | [Report](./BM-0398__pimlicolabs_alto.md) |
+| `BM-0399` | `B07` | `NomicFoundation/hardhat` | `ad1ef89a` | 0 | 55 ms | 0 | [Report](./BM-0399__NomicFoundation_hardhat.md) |
+| `BM-0400` | `B07` | `paradigmxyz/reth` | `e8dbfd2f` | 39 | 1.61 s | 3 | [Report](./BM-0400__paradigmxyz_reth.md) |
+| `BM-0401` | `B07` | `ethereum/go-ethereum` | `3addfb1b` | 56 | 931 ms | 0 | [Report](./BM-0401__ethereum_go-ethereum.md) |
+| `BM-0402` | `B07` | `NethermindEth/nethermind` | `ff61c0d6` | 237 | 3.80 s | 0 | [Report](./BM-0402__NethermindEth_nethermind.md) |
+| `BM-0403` | `B07` | `besu-eth/besu` | `41343a29` | 332 | 2.61 s | 0 | [Report](./BM-0403__besu-eth_besu.md) |
+| `BM-0404` | `B07` | `gnosis/gp-v2-contracts` | `16e23ec3` | 41 | 206 ms | 2 | [Report](./BM-0404__gnosis_gp-v2-contracts.md) |
+| `BM-0405` | `B07` | `cowprotocol/services` | `55713ffb` | 47 | 527 ms | 0 | [Report](./BM-0405__cowprotocol_services.md) |
+| `BM-0406` | `B07` | `1inch/limit-order-protocol` | `50bd1300` | 54 | 296 ms | 4 | [Report](./BM-0406__1inch_limit-order-protocol.md) |
+| `BM-0407` | `B07` | `1inch/fusion-protocol` | `b68b27b5` | 14 | 66 ms | 0 | [Report](./BM-0407__1inch_fusion-protocol.md) |
+| `BM-0408` | `B07` | `dydxprotocol/v4-chain` | `f3d3723c` | 136 | 1.78 s | 0 | [Report](./BM-0408__dydxprotocol_v4-chain.md) |
+| `BM-0409` | `B07` | `cosmos/cosmos-sdk` | `2fd06f18` | 115 | 917 ms | 0 | [Report](./BM-0409__cosmos_cosmos-sdk.md) |
+| `BM-0410` | `B07` | `lfdt-ibc/ibc-go` | `e4c06e03` | 50 | 620 ms | 0 | [Report](./BM-0410__lfdt-ibc_ibc-go.md) |
+| `BM-0411` | `B07` | `celestiaorg/celestia-app` | `eeb1ebef` | 26 | 1.26 s | 1 | [Report](./BM-0411__celestiaorg_celestia-app.md) |
+| `BM-0412` | `B07` | `solana-foundation/solana-web3.js` | `6425e4ed` | 0 | 30 ms | 0 | [Report](./BM-0412__solana-foundation_solana-web3.js.md) |
+| `BM-0413` | `B07` | `anza-xyz/agave` | `1e809a7a` | 4 | 757 ms | 0 | [Report](./BM-0413__anza-xyz_agave.md) |
+| `BM-0414` | `B07` | `switchboard-xyz/solana-sdk` | `2121341f` | 0 | 14 ms | 0 | [Report](./BM-0414__switchboard-xyz_solana-sdk.md) |
+| `BM-0415` | `B07` | `Squads-Protocol/v4` | `3a39735d` | 41 | 691 ms | 8 | [Report](./BM-0415__Squads-Protocol_v4.md) |
+| `BM-0416` | `B07` | `tensor-foundation/marketplace` | `8be7f2c3` | 49 | 1.26 s | 62 | [Report](./BM-0416__tensor-foundation_marketplace.md) |
+| `BM-0417` | `B07` | `Ellipsis-Labs/phoenix-v1` | `6ae54af5` | 45 | 1.30 s | 2 | [Report](./BM-0417__Ellipsis-Labs_phoenix-v1.md) |
+| `BM-0418` | `B07` | `scallop-io/sui-lending-protocol` | `334e93a1` | 56 | 94 ms | 6 | [Report](./BM-0418__scallop-io_sui-lending-protocol.md) |
+| `BM-0419` | `B07` | `move-language/move` | `c453c909` | 12 | 107 ms | 0 | [Report](./BM-0419__move-language_move.md) |
+| `BM-0420` | `B07` | `SunWeb3Sec/DeFiVulnLabs` | `f61f6ee5` | 57 | 1.04 s | 0 | [Report](./BM-0420__SunWeb3Sec_DeFiVulnLabs.md) |

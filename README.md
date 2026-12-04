@@ -8,12 +8,12 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | :--- | :--- |
 | **Engine Version** | `ShellMind Guard v3.0.9` (`177` rules) |
 | **Binary SHA256** | `d833e7dbbdc7d2ab1d41604c389288f2dbb9b6d95cc219f90393d6d10ed65ea8` |
-| **Progress** | **364 / 1,015 (35.9%)** — `364` completed, `0` errors/timeouts, `651` pending |
-| **Total Source Files Scanned** | **110,996** (`460,484` symbols, `1,667,760` graph edges) |
-| **Cumulative Scan Time** | **1025.74 s** |
-| **Total Findings (All Severities)** | **4,671** (`CRITICAL`: 1,060, `HIGH`: 2,493, `MEDIUM`: 972, `LOW`: 146, `INFO`: 0) |
-| **Zero-Finding Targets** | **109** / `364` completed |
-| **Last Updated** | `2026-12-04 21:01 UTC` |
+| **Progress** | **420 / 1,015 (41.4%)** — `420` completed, `0` errors/timeouts, `595` pending |
+| **Total Source Files Scanned** | **114,926** (`470,013` symbols, `1,680,304` graph edges) |
+| **Cumulative Scan Time** | **1076.14 s** |
+| **Total Findings (All Severities)** | **4,918** (`CRITICAL`: 1,179, `HIGH`: 2,617, `MEDIUM`: 975, `LOW`: 147, `INFO`: 0) |
+| **Zero-Finding Targets** | **132** / `420` completed |
+| **Last Updated** | `2026-12-04 21:08 UTC` |
 
 ## Domain Overview (`D01`–`D11`)
 
@@ -21,7 +21,7 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | `D01` | Web / App SAST & Auth | 186 | 186/186 | 75,016 | 2,922 | 56 | [INDEX](./reports/d01-web-sast-auth/INDEX.md) |
 | `D02` | Cloud, IaC, K8s, CI/CD & Supply Chain | 122 | 122/122 | 26,621 | 803 | 41 | [INDEX](./reports/d02-cloud-iac-supply-chain/INDEX.md) |
-| `D03` | Web3 / Smart Contracts | 112 | 56/112 | 9,359 | 946 | 12 | [INDEX](./reports/d03-web3-smart-contracts/INDEX.md) |
+| `D03` | Web3 / Smart Contracts | 112 | 112/112 | 13,289 | 1,193 | 35 | [INDEX](./reports/d03-web3-smart-contracts/INDEX.md) |
 | `D04` | Memory, Systems & Formal Core | 112 | 0/112 | 0 | 0 | 0 | [INDEX](./reports/d04-memory-systems-formal/INDEX.md) |
 | `D05` | AI, LLM, ML & MCP Security | 91 | 0/91 | 0 | 0 | 0 | [INDEX](./reports/d05-ai-llm-ml-mcp/INDEX.md) |
 | `D06` | Cryptography & Post-Quantum | 74 | 0/74 | 0 | 0 | 0 | [INDEX](./reports/d06-crypto-pqc/INDEX.md) |
@@ -41,7 +41,7 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | `B04` | `D02` — Cloud, IaC, K8s, CI/CD & Supply Chain | 1/2 | `static` | 61 | 61/61 | Done (61/61 ok) |
 | `B05` | `D02` — Cloud, IaC, K8s, CI/CD & Supply Chain | 2/2 | `static` | 61 | 61/61 | Done (61/61 ok) |
 | `B06` | `D03` — Web3 / Smart Contracts | 1/2 | `static` | 56 | 56/56 | Done (56/56 ok) |
-| `B07` | `D03` — Web3 / Smart Contracts | 2/2 | `static` | 56 | 0/56 | Pending |
+| `B07` | `D03` — Web3 / Smart Contracts | 2/2 | `static` | 56 | 56/56 | Done (56/56 ok) |
 | `B08` | `D04` — Memory, Systems & Formal Core | 1/2 | `static` | 56 | 0/56 | Pending |
 | `B09` | `D04` — Memory, Systems & Formal Core | 2/2 | `static` | 56 | 0/56 | Pending |
 | `B10` | `D05` — AI, LLM, ML & MCP Security | 1/2 | `static` | 46 | 0/46 | Pending |
@@ -57,22 +57,22 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 
 | Rule ID | Total Count |
 | :--- | :---: |
+| `SMG-WEB3-SOLANA` | 466 |
 | `SMG-CSRF-001` | 418 |
-| `SMG-WEB3-SOLANA` | 368 |
 | `SMG-CICD-002` | 344 |
-| `SMG-DEP-001` | 250 |
+| `SMG-DEP-001` | 251 |
 | `SMG-ENG-LEAK` | 208 |
 | `SMG-XSS-001` | 205 |
-| `SMG-ENG-DEADLOCK` | 197 |
+| `SMG-ENG-DEADLOCK` | 198 |
+| `SMG-SOL-ARBITRARY-CPI` | 194 |
 | `SMG-AUTH-001` | 188 |
-| `SMG-SOL-ARBITRARY-CPI` | 185 |
 | `SMG-FE-ERR` | 180 |
-| `SMG-CRYPTO-001` | 151 |
+| `SMG-CRYPTO-001` | 153 |
+| `SMG-WEB3-ACCESS` | 148 |
 | `SMG-CFG-DOCKER` | 135 |
 | `SMG-PATH-001` | 131 |
 | `SMG-K8S-001` | 127 |
 | `SMG-CFG-CRYPTO` | 101 |
-| `SMG-WEB3-ACCESS` | 100 |
 | `SMG-SQLI-001` | 89 |
 | `SMG-CFG-IAC-CRYPTO` | 69 |
 | `SMG-SSRF-REDIRECT` | 60 |
