@@ -1,9 +1,9 @@
 # D01 — Web / App SAST & Auth
 
 - **Engine:** ShellMind Guard `v3.0.9`
-- **Progress:** 124 / 186 (`124` ok, `0` failed/timeout)
-- **Files Scanned:** 55,771 | **Total Findings:** 2,494 | **Zero-Finding Targets:** 31
-- **Updated:** 2026-12-04 20:16 UTC
+- **Progress:** 186 / 186 (`186` ok, `0` failed/timeout)
+- **Files Scanned:** 75,016 | **Total Findings:** 2,922 | **Zero-Finding Targets:** 56
+- **Updated:** 2026-12-04 20:31 UTC
 
 | ID | Batch | Target | Commit | Files | Time | Findings | Report |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -131,65 +131,65 @@
 | `BM-0122` | `B02` | `aio-libs/aiohttp` | `abbb10cd` | 52 | 2.09 s | 0 | [Report](./BM-0122__aio-libs_aiohttp.md) |
 | `BM-0123` | `B02` | `sanic-org/sanic` | `5ffc7b37` | 135 | 1.48 s | 0 | [Report](./BM-0123__sanic-org_sanic.md) |
 | `BM-0124` | `B02` | `litestar-org/litestar` | `dc178b31` | 309 | 4.46 s | 1 | [Report](./BM-0124__litestar-org_litestar.md) |
-| `BM-0125` | `B03` | `bottlepy/bottle` | `-` | - | - | pending | - |
-| `BM-0126` | `B03` | `home-assistant/core` | `-` | - | - | pending | - |
-| `BM-0127` | `B03` | `apache/airflow` | `-` | - | - | pending | - |
-| `BM-0128` | `B03` | `PrefectHQ/prefect` | `-` | - | - | pending | - |
-| `BM-0129` | `B03` | `gofiber/contrib` | `-` | - | - | pending | - |
-| `BM-0130` | `B03` | `beego/beego` | `-` | - | - | pending | - |
-| `BM-0131` | `B03` | `revel/revel` | `-` | - | - | pending | - |
-| `BM-0132` | `B03` | `syncthing/syncthing` | `-` | - | - | pending | - |
-| `BM-0133` | `B03` | `photoprism/photoprism` | `-` | - | - | pending | - |
-| `BM-0134` | `B03` | `navidrome/navidrome` | `-` | - | - | pending | - |
-| `BM-0135` | `B03` | `filebrowser/filebrowser` | `-` | - | - | pending | - |
-| `BM-0136` | `B03` | `codeigniter4/CodeIgniter4` | `-` | - | - | pending | - |
-| `BM-0137` | `B03` | `cakephp/cakephp` | `-` | - | - | pending | - |
-| `BM-0138` | `B03` | `yiisoft/yii2` | `-` | - | - | pending | - |
-| `BM-0139` | `B03` | `PrestaShop/PrestaShop` | `-` | - | - | pending | - |
-| `BM-0140` | `B03` | `joomla/joomla-cms` | `-` | - | - | pending | - |
-| `BM-0141` | `B03` | `juice-shop/pwning-juice-shop` | `-` | - | - | pending | - |
-| `BM-0142` | `B03` | `twentyhq/twenty` | `-` | - | - | pending | - |
-| `BM-0143` | `B03` | `documenso/documenso` | `-` | - | - | pending | - |
-| `BM-0144` | `B03` | `formbricks/formbricks` | `-` | - | - | pending | - |
-| `BM-0145` | `B03` | `dubinc/dub.link` | `-` | - | - | pending | - |
-| `BM-0146` | `B03` | `umami-software/umami` | `-` | - | - | pending | - |
-| `BM-0147` | `B03` | `plausible/analytics` | `-` | - | - | pending | - |
-| `BM-0148` | `B03` | `requarks/wiki` | `-` | - | - | pending | - |
-| `BM-0149` | `B03` | `BookStackApp/BookStack` | `-` | - | - | pending | - |
-| `BM-0150` | `B03` | `flarum/framework` | `-` | - | - | pending | - |
-| `BM-0151` | `B03` | `pimcore/pimcore` | `-` | - | - | pending | - |
-| `BM-0152` | `B03` | `mautic/mautic` | `-` | - | - | pending | - |
-| `BM-0153` | `B03` | `invoiceninja/invoiceninja` | `-` | - | - | pending | - |
-| `BM-0154` | `B03` | `firefly-iii/firefly-iii` | `-` | - | - | pending | - |
-| `BM-0155` | `B03` | `grokability/snipe-it` | `-` | - | - | pending | - |
-| `BM-0156` | `B03` | `usememos/memos` | `-` | - | - | pending | - |
-| `BM-0157` | `B03` | `plankanban/planka` | `-` | - | - | pending | - |
-| `BM-0158` | `B03` | `hedgedoc/hedgedoc` | `-` | - | - | pending | - |
-| `BM-0159` | `B03` | `miniflux/v2` | `-` | - | - | pending | - |
-| `BM-0160` | `B03` | `gotify/server` | `-` | - | - | pending | - |
-| `BM-0161` | `B03` | `binwiederhier/ntfy` | `-` | - | - | pending | - |
-| `BM-0162` | `B03` | `louislam/uptime-kuma` | `-` | - | - | pending | - |
-| `BM-0163` | `B03` | `portainer/portainer` | `-` | - | - | pending | - |
-| `BM-0164` | `B03` | `traefik/mesh` | `-` | - | - | pending | - |
-| `BM-0165` | `B03` | `oauth2-proxy/oauth2-proxy` | `-` | - | - | pending | - |
-| `BM-0166` | `B03` | `pomerium/pomerium` | `-` | - | - | pending | - |
-| `BM-0167` | `B03` | `kanidm/kanidm` | `-` | - | - | pending | - |
-| `BM-0168` | `B03` | `poem-web/poem` | `-` | - | - | pending | - |
-| `BM-0169` | `B03` | `SeaQL/sea-orm` | `-` | - | - | pending | - |
-| `BM-0170` | `B03` | `diesel-rs/diesel` | `-` | - | - | pending | - |
-| `BM-0171` | `B03` | `transact-rs/sqlx` | `-` | - | - | pending | - |
-| `BM-0172` | `B03` | `odoo/odoo` | `-` | - | - | pending | - |
-| `BM-0173` | `B03` | `frappe/frappe` | `-` | - | - | pending | - |
-| `BM-0174` | `B03` | `inventree/InvenTree` | `-` | - | - | pending | - |
-| `BM-0175` | `B03` | `django-cms/django-cms` | `-` | - | - | pending | - |
-| `BM-0176` | `B03` | `indico/indico` | `-` | - | - | pending | - |
-| `BM-0177` | `B03` | `apache/superset` | `-` | - | - | pending | - |
-| `BM-0178` | `B03` | `metabase/metabase` | `-` | - | - | pending | - |
-| `BM-0179` | `B03` | `getredash/redash` | `-` | - | - | pending | - |
-| `BM-0180` | `B03` | `penpot/penpot` | `-` | - | - | pending | - |
-| `BM-0181` | `B03` | `jhipster/generator-jhipster` | `-` | - | - | pending | - |
-| `BM-0182` | `B03` | `dropwizard/dropwizard` | `-` | - | - | pending | - |
-| `BM-0183` | `B03` | `eclipse-vertx/vert.x` | `-` | - | - | pending | - |
-| `BM-0184` | `B03` | `micronaut-projects/micronaut-core` | `-` | - | - | pending | - |
-| `BM-0185` | `B03` | `ServiceStack/ServiceStack` | `-` | - | - | pending | - |
-| `BM-0186` | `B03` | `OWASP/SecurityShepherd` | `-` | - | - | pending | - |
+| `BM-0125` | `B03` | `bottlepy/bottle` | `4bf4816a` | 13 | 1.26 s | 6 | [Report](./BM-0125__bottlepy_bottle.md) |
+| `BM-0126` | `B03` | `home-assistant/core` | `03973e73` | 44 | 2.39 s | 1 | [Report](./BM-0126__home-assistant_core.md) |
+| `BM-0127` | `B03` | `apache/airflow` | `0a94b231` | 315 | 3.40 s | 90 | [Report](./BM-0127__apache_airflow.md) |
+| `BM-0128` | `B03` | `PrefectHQ/prefect` | `42dc7745` | 42 | 911 ms | 12 | [Report](./BM-0128__PrefectHQ_prefect.md) |
+| `BM-0129` | `B03` | `gofiber/contrib` | `f8452db0` | 191 | 2.02 s | 3 | [Report](./BM-0129__gofiber_contrib.md) |
+| `BM-0130` | `B03` | `beego/beego` | `939cfde3` | 70 | 979 ms | 1 | [Report](./BM-0130__beego_beego.md) |
+| `BM-0131` | `B03` | `revel/revel` | `b0531752` | 73 | 639 ms | 5 | [Report](./BM-0131__revel_revel.md) |
+| `BM-0132` | `B03` | `syncthing/syncthing` | `76540b6d` | 32 | 676 ms | 2 | [Report](./BM-0132__syncthing_syncthing.md) |
+| `BM-0133` | `B03` | `photoprism/photoprism` | `d23774d6` | 192 | 1.62 s | 22 | [Report](./BM-0133__photoprism_photoprism.md) |
+| `BM-0134` | `B03` | `navidrome/navidrome` | `de1aabed` | 153 | 1.97 s | 28 | [Report](./BM-0134__navidrome_navidrome.md) |
+| `BM-0135` | `B03` | `filebrowser/filebrowser` | `833d9088` | 26 | 2.03 s | 0 | [Report](./BM-0135__filebrowser_filebrowser.md) |
+| `BM-0136` | `B03` | `codeigniter4/CodeIgniter4` | `d4ff236c` | 56 | 1.15 s | 0 | [Report](./BM-0136__codeigniter4_CodeIgniter4.md) |
+| `BM-0137` | `B03` | `cakephp/cakephp` | `a4ac9ba3` | 126 | 998 ms | 0 | [Report](./BM-0137__cakephp_cakephp.md) |
+| `BM-0138` | `B03` | `yiisoft/yii2` | `07901695` | 172 | 1.46 s | 1 | [Report](./BM-0138__yiisoft_yii2.md) |
+| `BM-0139` | `B03` | `PrestaShop/PrestaShop` | `16cd7254` | 13 | 1.34 s | 1 | [Report](./BM-0139__PrestaShop_PrestaShop.md) |
+| `BM-0140` | `B03` | `joomla/joomla-cms` | `c5fc2242` | 13 | 269 ms | 0 | [Report](./BM-0140__joomla_joomla-cms.md) |
+| `BM-0141` | `B03` | `juice-shop/pwning-juice-shop` | `dc079b78` | 12 | 266 ms | 3 | [Report](./BM-0141__juice-shop_pwning-juice-shop.md) |
+| `BM-0142` | `B03` | `twentyhq/twenty` | `7feaaa19` | 11,493 | 51.80 s | 88 | [Report](./BM-0142__twentyhq_twenty.md) |
+| `BM-0143` | `B03` | `documenso/documenso` | `c1ab97e7` | 919 | 9.97 s | 31 | [Report](./BM-0143__documenso_documenso.md) |
+| `BM-0144` | `B03` | `formbricks/formbricks` | `03865b2f` | 751 | 4.59 s | 6 | [Report](./BM-0144__formbricks_formbricks.md) |
+| `BM-0145` | `B03` | `dubinc/dub.link` | `d491d094` | 140 | 654 ms | 7 | [Report](./BM-0145__dubinc_dub.link.md) |
+| `BM-0146` | `B03` | `umami-software/umami` | `71b7be54` | 193 | 2.55 s | 5 | [Report](./BM-0146__umami-software_umami.md) |
+| `BM-0147` | `B03` | `plausible/analytics` | `53c6ce3c` | 0 | 36 ms | 0 | [Report](./BM-0147__plausible_analytics.md) |
+| `BM-0148` | `B03` | `requarks/wiki` | `ac06c172` | 0 | 17 ms | 0 | [Report](./BM-0148__requarks_wiki.md) |
+| `BM-0149` | `B03` | `BookStackApp/BookStack` | `a2228ecc` | 55 | 424 ms | 0 | [Report](./BM-0149__BookStackApp_BookStack.md) |
+| `BM-0150` | `B03` | `flarum/framework` | `bfd35e7e` | 184 | 529 ms | 0 | [Report](./BM-0150__flarum_framework.md) |
+| `BM-0151` | `B03` | `pimcore/pimcore` | `7ae8c6ac` | 0 | 21 ms | 0 | [Report](./BM-0151__pimcore_pimcore.md) |
+| `BM-0152` | `B03` | `mautic/mautic` | `75ff0d78` | 158 | 1.16 s | 0 | [Report](./BM-0152__mautic_mautic.md) |
+| `BM-0153` | `B03` | `invoiceninja/invoiceninja` | `40a67c46` | 618 | 5.08 s | 3 | [Report](./BM-0153__invoiceninja_invoiceninja.md) |
+| `BM-0154` | `B03` | `firefly-iii/firefly-iii` | `18542db4` | 127 | 1.33 s | 0 | [Report](./BM-0154__firefly-iii_firefly-iii.md) |
+| `BM-0155` | `B03` | `grokability/snipe-it` | `b9dd9112` | 119 | 2.35 s | 4 | [Report](./BM-0155__grokability_snipe-it.md) |
+| `BM-0156` | `B03` | `usememos/memos` | `a05e7cc3` | 0 | 52 ms | 0 | [Report](./BM-0156__usememos_memos.md) |
+| `BM-0157` | `B03` | `plankanban/planka` | `2cf42382` | 381 | 2.47 s | 0 | [Report](./BM-0157__plankanban_planka.md) |
+| `BM-0158` | `B03` | `hedgedoc/hedgedoc` | `389206fc` | 206 | 605 ms | 11 | [Report](./BM-0158__hedgedoc_hedgedoc.md) |
+| `BM-0159` | `B03` | `miniflux/v2` | `6094edea` | 127 | 994 ms | 3 | [Report](./BM-0159__miniflux_v2.md) |
+| `BM-0160` | `B03` | `gotify/server` | `f9b1bc65` | 21 | 515 ms | 0 | [Report](./BM-0160__gotify_server.md) |
+| `BM-0161` | `B03` | `binwiederhier/ntfy` | `cacadbb8` | 39 | 1.01 s | 1 | [Report](./BM-0161__binwiederhier_ntfy.md) |
+| `BM-0162` | `B03` | `louislam/uptime-kuma` | `55afdf01` | 247 | 1.37 s | 32 | [Report](./BM-0162__louislam_uptime-kuma.md) |
+| `BM-0163` | `B03` | `portainer/portainer` | `8abe4cfc` | 282 | 1.48 s | 9 | [Report](./BM-0163__portainer_portainer.md) |
+| `BM-0164` | `B03` | `traefik/mesh` | `9a344c91` | 22 | 307 ms | 2 | [Report](./BM-0164__traefik_mesh.md) |
+| `BM-0165` | `B03` | `oauth2-proxy/oauth2-proxy` | `b5f2ba9e` | 50 | 483 ms | 5 | [Report](./BM-0165__oauth2-proxy_oauth2-proxy.md) |
+| `BM-0166` | `B03` | `pomerium/pomerium` | `204ada58` | 34 | 685 ms | 0 | [Report](./BM-0166__pomerium_pomerium.md) |
+| `BM-0167` | `B03` | `kanidm/kanidm` | `faa26da6` | 83 | 3.85 s | 1 | [Report](./BM-0167__kanidm_kanidm.md) |
+| `BM-0168` | `B03` | `poem-web/poem` | `eddf7997` | 121 | 1.84 s | 2 | [Report](./BM-0168__poem-web_poem.md) |
+| `BM-0169` | `B03` | `SeaQL/sea-orm` | `f6fe07db` | 13 | 676 ms | 0 | [Report](./BM-0169__SeaQL_sea-orm.md) |
+| `BM-0170` | `B03` | `diesel-rs/diesel` | `6128aba4` | 46 | 1.52 s | 0 | [Report](./BM-0170__diesel-rs_diesel.md) |
+| `BM-0171` | `B03` | `transact-rs/sqlx` | `4328d858` | 104 | 1.69 s | 0 | [Report](./BM-0171__transact-rs_sqlx.md) |
+| `BM-0172` | `B03` | `odoo/odoo` | `5ba74248` | 4 | 882 ms | 1 | [Report](./BM-0172__odoo_odoo.md) |
+| `BM-0173` | `B03` | `frappe/frappe` | `05ccd2fc` | 6 | 256 ms | 2 | [Report](./BM-0173__frappe_frappe.md) |
+| `BM-0174` | `B03` | `inventree/InvenTree` | `81bf2ea2` | 19 | 394 ms | 0 | [Report](./BM-0174__inventree_InvenTree.md) |
+| `BM-0175` | `B03` | `django-cms/django-cms` | `20fc5bbc` | 25 | 790 ms | 0 | [Report](./BM-0175__django-cms_django-cms.md) |
+| `BM-0176` | `B03` | `indico/indico` | `5e523ddb` | 354 | 3.01 s | 19 | [Report](./BM-0176__indico_indico.md) |
+| `BM-0177` | `B03` | `apache/superset` | `b2462c06` | 65 | 2.65 s | 1 | [Report](./BM-0177__apache_superset.md) |
+| `BM-0178` | `B03` | `metabase/metabase` | `6e01b48e` | 0 | 12 ms | 0 | [Report](./BM-0178__metabase_metabase.md) |
+| `BM-0179` | `B03` | `getredash/redash` | `4b6a2fad` | 26 | 246 ms | 5 | [Report](./BM-0179__getredash_redash.md) |
+| `BM-0180` | `B03` | `penpot/penpot` | `fba0c31a` | 0 | 25 ms | 0 | [Report](./BM-0180__penpot_penpot.md) |
+| `BM-0181` | `B03` | `jhipster/generator-jhipster` | `608d8246` | 1 | 94 ms | 1 | [Report](./BM-0181__jhipster_generator-jhipster.md) |
+| `BM-0182` | `B03` | `dropwizard/dropwizard` | `9010cab1` | 49 | 280 ms | 0 | [Report](./BM-0182__dropwizard_dropwizard.md) |
+| `BM-0183` | `B03` | `eclipse-vertx/vert.x` | `867d40ba` | 205 | 3.22 s | 0 | [Report](./BM-0183__eclipse-vertx_vert.x.md) |
+| `BM-0184` | `B03` | `micronaut-projects/micronaut-core` | `28001570` | 174 | 3.44 s | 0 | [Report](./BM-0184__micronaut-projects_micronaut-core.md) |
+| `BM-0185` | `B03` | `ServiceStack/ServiceStack` | `c170e821` | 57 | 908 ms | 5 | [Report](./BM-0185__ServiceStack_ServiceStack.md) |
+| `BM-0186` | `B03` | `OWASP/SecurityShepherd` | `96d0fa52` | 184 | 1.67 s | 9 | [Report](./BM-0186__OWASP_SecurityShepherd.md) |
