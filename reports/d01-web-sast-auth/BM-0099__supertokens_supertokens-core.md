@@ -1,0 +1,47 @@
+# Benchmark Report — `BM-0099` (`supertokens/supertokens-core`)
+
+- **Repository:** [supertokens/supertokens-core](https://github.com/supertokens/supertokens-core)
+- **Pinned Commit:** [`b179aedddfea`](https://github.com/supertokens/supertokens-core/commit/b179aedddfeaa9577fd0a464998ea672f443fdb8)
+- **Domain:** `D01` — Web / App SAST & Auth
+- **Batch / Wave Origin:** `B02` (Wave `W4`, `W4-D01-03`)
+- **Target Category:** `prod`
+- **Engine:** `ShellMind Guard v3.0.9` (SHA256: `d3da70a427a9f9ba...`)
+- **Scanned At (UTC):** `2026-12-04T20:14:20Z`
+- **Status:** `ok`
+
+## Scan Telemetry
+
+| Metric | Value |
+| :--- | :---: |
+| **Files Scanned** | 392 |
+| **Symbols Indexed** | 2,763 |
+| **Graph Edges** | 10,955 |
+| **Entry Routes** | 0 |
+| **Wall-Clock Duration** | 6,551 ms (6.55 s) |
+| **Total Findings** | **1** |
+| **Confirmed / Heuristic** | 0 / 1 |
+
+## Severity Breakdown
+
+| Severity | Count |
+| :--- | :---: |
+| `CRITICAL` | 0 |
+| `HIGH` | 1 |
+| `MEDIUM` | 0 |
+| `LOW` | 0 |
+| `INFO` | 0 |
+
+## Rule-ID Breakdown (Aggregate Counts Only)
+
+| Rule ID | Count |
+| :--- | :---: |
+| `SMG-SSRF-001` | 1 |
+
+## Reproduce Locally
+
+```bash
+git clone --depth 1 https://github.com/supertokens/supertokens-core.git /tmp/repro-BM-0099
+smg scan /tmp/repro-BM-0099 --json
+```
+
+> **Responsible Disclosure Notice:** This benchmark report intentionally publishes aggregate telemetry and Rule-ID counts only—never raw third-party source snippets, exploit payloads, or sensitive values.
