@@ -1,22 +1,22 @@
 {
   "engine_version": "v3.0.9",
   "binary_sha256": "d833e7dbbdc7d2ab1d41604c389288f2dbb9b6d95cc219f90393d6d10ed65ea8",
-  "updated_utc": "2026-12-04 22:31 UTC",
+  "updated_utc": "2026-12-04 22:46 UTC",
   "total_targets": 1015,
-  "completed_ok": 957,
-  "completed_err": 0,
-  "pending": 58,
+  "completed_ok": 971,
+  "completed_err": 44,
+  "pending": 0,
   "total_files_scanned": 265890,
   "total_symbols": 1606634,
   "total_edges": 4392737,
-  "total_duration_ms": 3232614,
-  "total_findings": 20781,
+  "total_duration_ms": 3281305,
+  "total_findings": 20852,
   "zero_finding_targets": 310,
   "by_severity": {
-    "CRITICAL": 3998,
-    "HIGH": 12469,
-    "MEDIUM": 3973,
-    "LOW": 341
+    "CRITICAL": 4006,
+    "HIGH": 12493,
+    "MEDIUM": 3993,
+    "LOW": 360
   },
   "top_rules": {
     "SMG-MEM-BOUNDS": 7597,
