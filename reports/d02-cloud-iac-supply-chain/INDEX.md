@@ -1,9 +1,9 @@
 # D02 — Cloud, IaC, K8s, CI/CD & Supply Chain
 
 - **Engine:** ShellMind Guard `v3.0.9`
-- **Progress:** 61 / 122 (`61` ok, `0` failed/timeout)
-- **Files Scanned:** 19,212 | **Total Findings:** 506 | **Zero-Finding Targets:** 19
-- **Updated:** 2026-12-04 20:46 UTC
+- **Progress:** 122 / 122 (`122` ok, `0` failed/timeout)
+- **Files Scanned:** 26,621 | **Total Findings:** 803 | **Zero-Finding Targets:** 41
+- **Updated:** 2026-12-04 20:53 UTC
 
 | ID | Batch | Target | Commit | Files | Time | Findings | Report |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -68,64 +68,64 @@
 | `BM-0245` | `B04` | `actions/checkout` | `f548e57e` | 21 | 396 ms | 0 | [Report](./BM-0245__actions_checkout.md) |
 | `BM-0246` | `B04` | `actions/setup-node` | `8fccf151` | 16 | 300 ms | 0 | [Report](./BM-0246__actions_setup-node.md) |
 | `BM-0247` | `B04` | `jenkinsci/jenkins` | `a1a9353f` | 53 | 737 ms | 0 | [Report](./BM-0247__jenkinsci_jenkins.md) |
-| `BM-0248` | `B05` | `woodpecker-ci/woodpecker` | `-` | - | - | pending | - |
-| `BM-0249` | `B05` | `containerd/containerd` | `-` | - | - | pending | - |
-| `BM-0250` | `B05` | `opencontainers/runc` | `-` | - | - | pending | - |
-| `BM-0251` | `B05` | `podman-container-tools/podman` | `-` | - | - | pending | - |
-| `BM-0252` | `B05` | `podman-container-tools/buildah` | `-` | - | - | pending | - |
-| `BM-0253` | `B05` | `moby/buildkit` | `-` | - | - | pending | - |
-| `BM-0254` | `B05` | `GoogleContainerTools/kaniko` | `-` | - | - | pending | - |
-| `BM-0255` | `B05` | `GoogleContainerTools/distroless` | `-` | - | - | pending | - |
-| `BM-0256` | `B05` | `kubernetes-sigs/kustomize` | `-` | - | - | pending | - |
-| `BM-0257` | `B05` | `kubernetes-sigs/kind` | `-` | - | - | pending | - |
-| `BM-0258` | `B05` | `kubernetes-sigs/metrics-server` | `-` | - | - | pending | - |
-| `BM-0259` | `B05` | `kubernetes-sigs/secrets-store-csi-driver` | `-` | - | - | pending | - |
-| `BM-0260` | `B05` | `kedacore/keda` | `-` | - | - | pending | - |
-| `BM-0261` | `B05` | `velero-io/velero` | `-` | - | - | pending | - |
-| `BM-0262` | `B05` | `longhorn/longhorn-manager` | `-` | - | - | pending | - |
-| `BM-0263` | `B05` | `rook/rook` | `-` | - | - | pending | - |
-| `BM-0264` | `B05` | `prometheus-operator/prometheus-operator` | `-` | - | - | pending | - |
-| `BM-0265` | `B05` | `grafana/loki` | `-` | - | - | pending | - |
-| `BM-0266` | `B05` | `open-telemetry/opentelemetry-operator` | `-` | - | - | pending | - |
-| `BM-0267` | `B05` | `terraform-aws-modules/terraform-aws-alb` | `-` | - | - | pending | - |
-| `BM-0268` | `B05` | `terraform-aws-modules/terraform-aws-ecs` | `-` | - | - | pending | - |
-| `BM-0269` | `B05` | `terraform-aws-modules/terraform-aws-kms` | `-` | - | - | pending | - |
-| `BM-0270` | `B05` | `terraform-aws-modules/terraform-aws-cloudfront` | `-` | - | - | pending | - |
-| `BM-0271` | `B05` | `terraform-google-modules/terraform-google-iam` | `-` | - | - | pending | - |
-| `BM-0272` | `B05` | `terraform-google-modules/terraform-google-cloud-storage` | `-` | - | - | pending | - |
-| `BM-0273` | `B05` | `Azure/terraform-azurerm-avm-res-storage-storageaccount` | `-` | - | - | pending | - |
-| `BM-0274` | `B05` | `gruntwork-io/terragrunt` | `-` | - | - | pending | - |
-| `BM-0275` | `B05` | `opentofu/opentofu` | `-` | - | - | pending | - |
-| `BM-0276` | `B05` | `nektos/act` | `-` | - | - | pending | - |
-| `BM-0277` | `B05` | `concourse/concourse` | `-` | - | - | pending | - |
-| `BM-0278` | `B05` | `spiffe/spire` | `-` | - | - | pending | - |
-| `BM-0279` | `B05` | `kubernetes-sigs/karpenter` | `-` | - | - | pending | - |
-| `BM-0280` | `B05` | `kubernetes-sigs/descheduler` | `-` | - | - | pending | - |
-| `BM-0281` | `B05` | `kubernetes-sigs/aws-load-balancer-controller` | `-` | - | - | pending | - |
-| `BM-0282` | `B05` | `kubernetes-sigs/node-feature-discovery` | `-` | - | - | pending | - |
-| `BM-0283` | `B05` | `metallb/metallb` | `-` | - | - | pending | - |
-| `BM-0284` | `B05` | `projectcalico/calico` | `-` | - | - | pending | - |
-| `BM-0285` | `B05` | `flannel-io/flannel` | `-` | - | - | pending | - |
-| `BM-0286` | `B05` | `kubevirt/kubevirt` | `-` | - | - | pending | - |
-| `BM-0287` | `B05` | `harvester/harvester` | `-` | - | - | pending | - |
-| `BM-0288` | `B05` | `loft-sh/vcluster` | `-` | - | - | pending | - |
-| `BM-0289` | `B05` | `knative/serving` | `-` | - | - | pending | - |
-| `BM-0290` | `B05` | `dapr/dapr` | `-` | - | - | pending | - |
-| `BM-0291` | `B05` | `keptn/lifecycle-toolkit` | `-` | - | - | pending | - |
-| `BM-0292` | `B05` | `chainguard-dev/apko` | `-` | - | - | pending | - |
-| `BM-0293` | `B05` | `chainguard-dev/melange` | `-` | - | - | pending | - |
-| `BM-0294` | `B05` | `ko-build/ko` | `-` | - | - | pending | - |
-| `BM-0295` | `B05` | `buildpacks/pack` | `-` | - | - | pending | - |
-| `BM-0296` | `B05` | `in-toto/in-toto-golang` | `-` | - | - | pending | - |
-| `BM-0297` | `B05` | `slsa-framework/slsa-github-generator` | `-` | - | - | pending | - |
-| `BM-0298` | `B05` | `cdxgen/cdxgen` | `-` | - | - | pending | - |
-| `BM-0299` | `B05` | `terraform-aws-modules/terraform-aws-route53` | `-` | - | - | pending | - |
-| `BM-0300` | `B05` | `terraform-aws-modules/terraform-aws-autoscaling` | `-` | - | - | pending | - |
-| `BM-0301` | `B05` | `terraform-aws-modules/terraform-aws-dynamodb-table` | `-` | - | - | pending | - |
-| `BM-0302` | `B05` | `terraform-aws-modules/terraform-aws-sqs` | `-` | - | - | pending | - |
-| `BM-0303` | `B05` | `terraform-aws-modules/terraform-aws-sns` | `-` | - | - | pending | - |
-| `BM-0304` | `B05` | `terraform-google-modules/terraform-google-sql-db` | `-` | - | - | pending | - |
-| `BM-0305` | `B05` | `terraform-google-modules/terraform-google-project-factory` | `-` | - | - | pending | - |
-| `BM-0306` | `B05` | `Azure/terraform-azurerm-vnet` | `-` | - | - | pending | - |
-| `BM-0307` | `B05` | `ansible/ansible` | `-` | - | - | pending | - |
-| `BM-0308` | `B05` | `gocd/gocd` | `-` | - | - | pending | - |
+| `BM-0248` | `B05` | `woodpecker-ci/woodpecker` | `3f041edb` | 179 | 1.01 s | 1 | [Report](./BM-0248__woodpecker-ci_woodpecker.md) |
+| `BM-0249` | `B05` | `containerd/containerd` | `14d0cedc` | 41 | 524 ms | 0 | [Report](./BM-0249__containerd_containerd.md) |
+| `BM-0250` | `B05` | `opencontainers/runc` | `3942c435` | 93 | 853 ms | 6 | [Report](./BM-0250__opencontainers_runc.md) |
+| `BM-0251` | `B05` | `podman-container-tools/podman` | `bcab6c9b` | 152 | 1.89 s | 1 | [Report](./BM-0251__podman-container-tools_podman.md) |
+| `BM-0252` | `B05` | `podman-container-tools/buildah` | `13bbf638` | 471 | 4.67 s | 13 | [Report](./BM-0252__podman-container-tools_buildah.md) |
+| `BM-0253` | `B05` | `moby/buildkit` | `fc4b6bb0` | 187 | 2.74 s | 34 | [Report](./BM-0253__moby_buildkit.md) |
+| `BM-0254` | `B05` | `GoogleContainerTools/kaniko` | `236ba569` | 4 | 227 ms | 0 | [Report](./BM-0254__GoogleContainerTools_kaniko.md) |
+| `BM-0255` | `B05` | `GoogleContainerTools/distroless` | `ea457bda` | 72 | 275 ms | 12 | [Report](./BM-0255__GoogleContainerTools_distroless.md) |
+| `BM-0256` | `B05` | `kubernetes-sigs/kustomize` | `046e4a16` | 4 | 225 ms | 0 | [Report](./BM-0256__kubernetes-sigs_kustomize.md) |
+| `BM-0257` | `B05` | `kubernetes-sigs/kind` | `9abdf1c7` | 68 | 506 ms | 2 | [Report](./BM-0257__kubernetes-sigs_kind.md) |
+| `BM-0258` | `B05` | `kubernetes-sigs/metrics-server` | `994ddfe2` | 25 | 197 ms | 0 | [Report](./BM-0258__kubernetes-sigs_metrics-server.md) |
+| `BM-0259` | `B05` | `kubernetes-sigs/secrets-store-csi-driver` | `e3d1a534` | 45 | 284 ms | 4 | [Report](./BM-0259__kubernetes-sigs_secrets-store-csi-driver.md) |
+| `BM-0260` | `B05` | `kedacore/keda` | `e156c60e` | 153 | 1.58 s | 1 | [Report](./BM-0260__kedacore_keda.md) |
+| `BM-0261` | `B05` | `velero-io/velero` | `d69a4099` | 48 | 1.29 s | 0 | [Report](./BM-0261__velero-io_velero.md) |
+| `BM-0262` | `B05` | `longhorn/longhorn-manager` | `cec1f1f7` | 344 | 10.36 s | 2 | [Report](./BM-0262__longhorn_longhorn-manager.md) |
+| `BM-0263` | `B05` | `rook/rook` | `b30f61a0` | 246 | 3.39 s | 8 | [Report](./BM-0263__rook_rook.md) |
+| `BM-0264` | `B05` | `prometheus-operator/prometheus-operator` | `905940b5` | 118 | 1.96 s | 2 | [Report](./BM-0264__prometheus-operator_prometheus-operator.md) |
+| `BM-0265` | `B05` | `grafana/loki` | `81613ab2` | 204 | 1.21 s | 1 | [Report](./BM-0265__grafana_loki.md) |
+| `BM-0266` | `B05` | `open-telemetry/opentelemetry-operator` | `c89a5088` | 97 | 857 ms | 1 | [Report](./BM-0266__open-telemetry_opentelemetry-operator.md) |
+| `BM-0267` | `B05` | `terraform-aws-modules/terraform-aws-alb` | `6c6e48c1` | 38 | 264 ms | 11 | [Report](./BM-0267__terraform-aws-modules_terraform-aws-alb.md) |
+| `BM-0268` | `B05` | `terraform-aws-modules/terraform-aws-ecs` | `d15b8b55` | 74 | 805 ms | 7 | [Report](./BM-0268__terraform-aws-modules_terraform-aws-ecs.md) |
+| `BM-0269` | `B05` | `terraform-aws-modules/terraform-aws-kms` | `d25e459b` | 20 | 207 ms | 8 | [Report](./BM-0269__terraform-aws-modules_terraform-aws-kms.md) |
+| `BM-0270` | `B05` | `terraform-aws-modules/terraform-aws-cloudfront` | `08d61f52` | 38 | 261 ms | 7 | [Report](./BM-0270__terraform-aws-modules_terraform-aws-cloudfront.md) |
+| `BM-0271` | `B05` | `terraform-google-modules/terraform-google-iam` | `9b9eacfa` | 234 | 389 ms | 0 | [Report](./BM-0271__terraform-google-modules_terraform-google-iam.md) |
+| `BM-0272` | `B05` | `terraform-google-modules/terraform-google-cloud-storage` | `c7effc0b` | 33 | 253 ms | 2 | [Report](./BM-0272__terraform-google-modules_terraform-google-cloud-storage.md) |
+| `BM-0273` | `B05` | `Azure/terraform-azurerm-avm-res-storage-storageaccount` | `64c7d672` | 230 | 930 ms | 0 | [Report](./BM-0273__Azure_terraform-azurerm-avm-res-storage-storageaccount.md) |
+| `BM-0274` | `B05` | `gruntwork-io/terragrunt` | `58edb2c3` | 235 | 3.37 s | 0 | [Report](./BM-0274__gruntwork-io_terragrunt.md) |
+| `BM-0275` | `B05` | `opentofu/opentofu` | `fdc841b6` | 353 | 4.28 s | 3 | [Report](./BM-0275__opentofu_opentofu.md) |
+| `BM-0276` | `B05` | `nektos/act` | `9ae6f100` | 22 | 1.36 s | 1 | [Report](./BM-0276__nektos_act.md) |
+| `BM-0277` | `B05` | `concourse/concourse` | `ef889080` | 180 | 1.93 s | 1 | [Report](./BM-0277__concourse_concourse.md) |
+| `BM-0278` | `B05` | `spiffe/spire` | `d4c6c0d9` | 387 | 5.12 s | 3 | [Report](./BM-0278__spiffe_spire.md) |
+| `BM-0279` | `B05` | `kubernetes-sigs/karpenter` | `abfd439e` | 103 | 1.24 s | 0 | [Report](./BM-0279__kubernetes-sigs_karpenter.md) |
+| `BM-0280` | `B05` | `kubernetes-sigs/descheduler` | `76092125` | 15 | 350 ms | 0 | [Report](./BM-0280__kubernetes-sigs_descheduler.md) |
+| `BM-0281` | `B05` | `kubernetes-sigs/aws-load-balancer-controller` | `2cd44631` | 67 | 465 ms | 0 | [Report](./BM-0281__kubernetes-sigs_aws-load-balancer-controller.md) |
+| `BM-0282` | `B05` | `kubernetes-sigs/node-feature-discovery` | `f70c55ae` | 224 | 487 ms | 6 | [Report](./BM-0282__kubernetes-sigs_node-feature-discovery.md) |
+| `BM-0283` | `B05` | `metallb/metallb` | `44aa48a1` | 19 | 208 ms | 5 | [Report](./BM-0283__metallb_metallb.md) |
+| `BM-0284` | `B05` | `projectcalico/calico` | `0006148b` | 58 | 421 ms | 16 | [Report](./BM-0284__projectcalico_calico.md) |
+| `BM-0285` | `B05` | `flannel-io/flannel` | `e24fb49f` | 41 | 464 ms | 8 | [Report](./BM-0285__flannel-io_flannel.md) |
+| `BM-0286` | `B05` | `kubevirt/kubevirt` | `a24040a9` | 125 | 2.59 s | 5 | [Report](./BM-0286__kubevirt_kubevirt.md) |
+| `BM-0287` | `B05` | `harvester/harvester` | `d4ff6bb0` | 158 | 3.12 s | 4 | [Report](./BM-0287__harvester_harvester.md) |
+| `BM-0288` | `B05` | `loft-sh/vcluster` | `1d9f5651` | 93 | 1.50 s | 0 | [Report](./BM-0288__loft-sh_vcluster.md) |
+| `BM-0289` | `B05` | `knative/serving` | `418a2f78` | 139 | 1.17 s | 0 | [Report](./BM-0289__knative_serving.md) |
+| `BM-0290` | `B05` | `dapr/dapr` | `f5429b87` | 8 | 253 ms | 0 | [Report](./BM-0290__dapr_dapr.md) |
+| `BM-0291` | `B05` | `keptn/lifecycle-toolkit` | `40e195d7` | 46 | 533 ms | 0 | [Report](./BM-0291__keptn_lifecycle-toolkit.md) |
+| `BM-0292` | `B05` | `chainguard-dev/apko` | `fd7eb0e7` | 30 | 692 ms | 0 | [Report](./BM-0292__chainguard-dev_apko.md) |
+| `BM-0293` | `B05` | `chainguard-dev/melange` | `cb960fdf` | 71 | 781 ms | 0 | [Report](./BM-0293__chainguard-dev_melange.md) |
+| `BM-0294` | `B05` | `ko-build/ko` | `fd148609` | 13 | 498 ms | 0 | [Report](./BM-0294__ko-build_ko.md) |
+| `BM-0295` | `B05` | `buildpacks/pack` | `e466bfc0` | 30 | 512 ms | 0 | [Report](./BM-0295__buildpacks_pack.md) |
+| `BM-0296` | `B05` | `in-toto/in-toto-golang` | `d73848d1` | 17 | 342 ms | 0 | [Report](./BM-0296__in-toto_in-toto-golang.md) |
+| `BM-0297` | `B05` | `slsa-framework/slsa-github-generator` | `0e6b7f63` | 31 | 257 ms | 0 | [Report](./BM-0297__slsa-framework_slsa-github-generator.md) |
+| `BM-0298` | `B05` | `cdxgen/cdxgen` | `8bb1f915` | 1,198 | 31.67 s | 66 | [Report](./BM-0298__cdxgen_cdxgen.md) |
+| `BM-0299` | `B05` | `terraform-aws-modules/terraform-aws-route53` | `883f987d` | 48 | 249 ms | 8 | [Report](./BM-0299__terraform-aws-modules_terraform-aws-route53.md) |
+| `BM-0300` | `B05` | `terraform-aws-modules/terraform-aws-autoscaling` | `6d1bd516` | 20 | 296 ms | 10 | [Report](./BM-0300__terraform-aws-modules_terraform-aws-autoscaling.md) |
+| `BM-0301` | `B05` | `terraform-aws-modules/terraform-aws-dynamodb-table` | `0be573f3` | 34 | 200 ms | 12 | [Report](./BM-0301__terraform-aws-modules_terraform-aws-dynamodb-table.md) |
+| `BM-0302` | `B05` | `terraform-aws-modules/terraform-aws-sqs` | `a68b4d51` | 20 | 153 ms | 7 | [Report](./BM-0302__terraform-aws-modules_terraform-aws-sqs.md) |
+| `BM-0303` | `B05` | `terraform-aws-modules/terraform-aws-sns` | `4538b7e2` | 20 | 153 ms | 7 | [Report](./BM-0303__terraform-aws-modules_terraform-aws-sns.md) |
+| `BM-0304` | `B05` | `terraform-google-modules/terraform-google-sql-db` | `5e5788a6` | 139 | 536 ms | 8 | [Report](./BM-0304__terraform-google-modules_terraform-google-sql-db.md) |
+| `BM-0305` | `B05` | `terraform-google-modules/terraform-google-project-factory` | `eeda8a6e` | 177 | 491 ms | 2 | [Report](./BM-0305__terraform-google-modules_terraform-google-project-factory.md) |
+| `BM-0306` | `B05` | `Azure/terraform-azurerm-vnet` | `042b225e` | 42 | 151 ms | 1 | [Report](./BM-0306__Azure_terraform-azurerm-vnet.md) |
+| `BM-0307` | `B05` | `ansible/ansible` | `439ded17` | 21 | 542 ms | 1 | [Report](./BM-0307__ansible_ansible.md) |
+| `BM-0308` | `B05` | `gocd/gocd` | `5c2666f5` | 7 | 145 ms | 0 | [Report](./BM-0308__gocd_gocd.md) |
