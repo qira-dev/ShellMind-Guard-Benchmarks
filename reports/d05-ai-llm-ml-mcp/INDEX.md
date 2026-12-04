@@ -1,9 +1,9 @@
 # D05 — AI, LLM, ML & MCP Security
 
 - **Engine:** ShellMind Guard `v3.0.9`
-- **Progress:** 46 / 91 (`46` ok, `0` failed/timeout)
-- **Files Scanned:** 26,880 | **Total Findings:** 822 | **Zero-Finding Targets:** 11
-- **Updated:** 2026-12-04 21:37 UTC
+- **Progress:** 91 / 91 (`91` ok, `0` failed/timeout)
+- **Files Scanned:** 34,633 | **Total Findings:** 1,194 | **Zero-Finding Targets:** 26
+- **Updated:** 2026-12-04 21:44 UTC
 
 | ID | Batch | Target | Commit | Files | Time | Findings | Report |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -53,48 +53,48 @@
 | `BM-0576` | `B10` | `PrefectHQ/fastmcp` | `8a310a7a` | 0 | 12 ms | 0 | [Report](./BM-0576__PrefectHQ_fastmcp.md) |
 | `BM-0577` | `B10` | `github/github-mcp-server` | `0f012013` | 91 | 4.51 s | 0 | [Report](./BM-0577__github_github-mcp-server.md) |
 | `BM-0578` | `B10` | `modelcontextprotocol/rust-sdk` | `37257723` | 70 | 6.28 s | 0 | [Report](./BM-0578__modelcontextprotocol_rust-sdk.md) |
-| `BM-0579` | `B11` | `NVIDIA/garak` | `-` | - | - | pending | - |
-| `BM-0580` | `B11` | `huggingface/diffusers` | `-` | - | - | pending | - |
-| `BM-0581` | `B11` | `huggingface/accelerate` | `-` | - | - | pending | - |
-| `BM-0582` | `B11` | `huggingface/peft` | `-` | - | - | pending | - |
-| `BM-0583` | `B11` | `huggingface/tokenizers` | `-` | - | - | pending | - |
-| `BM-0584` | `B11` | `huggingface/text-generation-inference` | `-` | - | - | pending | - |
-| `BM-0585` | `B11` | `huggingface/smolagents` | `-` | - | - | pending | - |
-| `BM-0586` | `B11` | `langchain-ai/langgraph` | `-` | - | - | pending | - |
-| `BM-0587` | `B11` | `deepset-ai/haystack` | `-` | - | - | pending | - |
-| `BM-0588` | `B11` | `stanfordnlp/dspy` | `-` | - | - | pending | - |
-| `BM-0589` | `B11` | `567-labs/instructor` | `-` | - | - | pending | - |
-| `BM-0590` | `B11` | `vanna-ai/vanna` | `-` | - | - | pending | - |
-| `BM-0591` | `B11` | `OpenHands/OpenHands` | `-` | - | - | pending | - |
-| `BM-0592` | `B11` | `Cinnamon/kotaemon` | `-` | - | - | pending | - |
-| `BM-0593` | `B11` | `infiniflow/ragflow` | `-` | - | - | pending | - |
-| `BM-0594` | `B11` | `weaviate/weaviate` | `-` | - | - | pending | - |
-| `BM-0595` | `B11` | `lancedb/lancedb` | `-` | - | - | pending | - |
-| `BM-0596` | `B11` | `pgvector/pgvector` | `-` | - | - | pending | - |
-| `BM-0597` | `B11` | `ggml-org/whisper.cpp` | `-` | - | - | pending | - |
-| `BM-0598` | `B11` | `triton-inference-server/server` | `-` | - | - | pending | - |
-| `BM-0599` | `B11` | `bentoml/BentoML` | `-` | - | - | pending | - |
-| `BM-0600` | `B11` | `modelcontextprotocol/go-sdk` | `-` | - | - | pending | - |
-| `BM-0601` | `B11` | `lastmile-ai/mcp-agent` | `-` | - | - | pending | - |
-| `BM-0602` | `B11` | `lm-sys/FastChat` | `-` | - | - | pending | - |
-| `BM-0603` | `B11` | `abetlen/llama-cpp-python` | `-` | - | - | pending | - |
-| `BM-0604` | `B11` | `vllm-project/aibrix` | `-` | - | - | pending | - |
-| `BM-0605` | `B11` | `NVIDIA/TensorRT-LLM` | `-` | - | - | pending | - |
-| `BM-0606` | `B11` | `mlc-ai/mlc-llm` | `-` | - | - | pending | - |
-| `BM-0607` | `B11` | `TabbyML/tabby` | `-` | - | - | pending | - |
-| `BM-0608` | `B11` | `continuedev/continue` | `-` | - | - | pending | - |
-| `BM-0609` | `B11` | `cline/cline` | `-` | - | - | pending | - |
-| `BM-0610` | `B11` | `RooCodeInc/Roo-Code` | `-` | - | - | pending | - |
-| `BM-0611` | `B11` | `Aider-AI/aider` | `-` | - | - | pending | - |
-| `BM-0612` | `B11` | `agno-agi/agno` | `-` | - | - | pending | - |
-| `BM-0613` | `B11` | `deepset-ai/haystack-experimental` | `-` | - | - | pending | - |
-| `BM-0614` | `B11` | `browser-use/browser-use` | `-` | - | - | pending | - |
-| `BM-0615` | `B11` | `firecrawl/firecrawl` | `-` | - | - | pending | - |
-| `BM-0616` | `B11` | `jina-ai/reader` | `-` | - | - | pending | - |
-| `BM-0617` | `B11` | `guardrails-ai/guardrails` | `-` | - | - | pending | - |
-| `BM-0618` | `B11` | `NVIDIA-NeMo/Guardrails` | `-` | - | - | pending | - |
-| `BM-0619` | `B11` | `promptfoo/promptfoo` | `-` | - | - | pending | - |
-| `BM-0620` | `B11` | `Azure/PyRIT` | `-` | - | - | pending | - |
-| `BM-0621` | `B11` | `protectai/llm-guard` | `-` | - | - | pending | - |
-| `BM-0622` | `B11` | `modelcontextprotocol/java-sdk` | `-` | - | - | pending | - |
-| `BM-0623` | `B11` | `modelcontextprotocol/csharp-sdk` | `-` | - | - | pending | - |
+| `BM-0579` | `B11` | `NVIDIA/garak` | `fba37d69` | 79 | 1.95 s | 7 | [Report](./BM-0579__NVIDIA_garak.md) |
+| `BM-0580` | `B11` | `huggingface/diffusers` | `f982295e` | 542 | 20.32 s | 16 | [Report](./BM-0580__huggingface_diffusers.md) |
+| `BM-0581` | `B11` | `huggingface/accelerate` | `bcc1fe6c` | 67 | 3.27 s | 6 | [Report](./BM-0581__huggingface_accelerate.md) |
+| `BM-0582` | `B11` | `huggingface/peft` | `26d926a3` | 257 | 6.80 s | 4 | [Report](./BM-0582__huggingface_peft.md) |
+| `BM-0583` | `B11` | `huggingface/tokenizers` | `e8becf21` | 2 | 312 ms | 0 | [Report](./BM-0583__huggingface_tokenizers.md) |
+| `BM-0584` | `B11` | `huggingface/text-generation-inference` | `b4adbf2f` | 13 | 839 ms | 0 | [Report](./BM-0584__huggingface_text-generation-inference.md) |
+| `BM-0585` | `B11` | `huggingface/smolagents` | `628ee5c0` | 21 | 1.34 s | 4 | [Report](./BM-0585__huggingface_smolagents.md) |
+| `BM-0586` | `B11` | `langchain-ai/langgraph` | `7ad8cdad` | 79 | 1.31 s | 0 | [Report](./BM-0586__langchain-ai_langgraph.md) |
+| `BM-0587` | `B11` | `deepset-ai/haystack` | `9ed16e37` | 135 | 1.82 s | 0 | [Report](./BM-0587__deepset-ai_haystack.md) |
+| `BM-0588` | `B11` | `stanfordnlp/dspy` | `e014d676` | 271 | 5.82 s | 12 | [Report](./BM-0588__stanfordnlp_dspy.md) |
+| `BM-0589` | `B11` | `567-labs/instructor` | `b01fff4e` | 216 | 5.29 s | 0 | [Report](./BM-0589__567-labs_instructor.md) |
+| `BM-0590` | `B11` | `vanna-ai/vanna` | `365d0617` | 283 | 3.01 s | 1 | [Report](./BM-0590__vanna-ai_vanna.md) |
+| `BM-0591` | `B11` | `OpenHands/OpenHands` | `2c4f4745` | 0 | 19 ms | 0 | [Report](./BM-0591__OpenHands_OpenHands.md) |
+| `BM-0592` | `B11` | `Cinnamon/kotaemon` | `9ad3e4e4` | 147 | 647 ms | 5 | [Report](./BM-0592__Cinnamon_kotaemon.md) |
+| `BM-0593` | `B11` | `infiniflow/ragflow` | `89a42372` | 3 | 182 ms | 0 | [Report](./BM-0593__infiniflow_ragflow.md) |
+| `BM-0594` | `B11` | `weaviate/weaviate` | `9878f9ba` | 659 | 22.91 s | 1 | [Report](./BM-0594__weaviate_weaviate.md) |
+| `BM-0595` | `B11` | `lancedb/lancedb` | `768d7a33` | 152 | 13.81 s | 5 | [Report](./BM-0595__lancedb_lancedb.md) |
+| `BM-0596` | `B11` | `pgvector/pgvector` | `a9c15caa` | 31 | 811 ms | 9 | [Report](./BM-0596__pgvector_pgvector.md) |
+| `BM-0597` | `B11` | `ggml-org/whisper.cpp` | `19788774` | 757 | 25.89 s | 154 | [Report](./BM-0597__ggml-org_whisper.cpp.md) |
+| `BM-0598` | `B11` | `triton-inference-server/server` | `51a9a9b2` | 55 | 1.64 s | 10 | [Report](./BM-0598__triton-inference-server_server.md) |
+| `BM-0599` | `B11` | `bentoml/BentoML` | `adb91c7c` | 204 | 2.12 s | 26 | [Report](./BM-0599__bentoml_BentoML.md) |
+| `BM-0600` | `B11` | `modelcontextprotocol/go-sdk` | `e3114cbc` | 25 | 884 ms | 5 | [Report](./BM-0600__modelcontextprotocol_go-sdk.md) |
+| `BM-0601` | `B11` | `lastmile-ai/mcp-agent` | `f62d8493` | 352 | 3.75 s | 7 | [Report](./BM-0601__lastmile-ai_mcp-agent.md) |
+| `BM-0602` | `B11` | `lm-sys/FastChat` | `587d5cfa` | 70 | 1.10 s | 14 | [Report](./BM-0602__lm-sys_FastChat.md) |
+| `BM-0603` | `B11` | `abetlen/llama-cpp-python` | `77fbb5d7` | 8 | 129 ms | 1 | [Report](./BM-0603__abetlen_llama-cpp-python.md) |
+| `BM-0604` | `B11` | `vllm-project/aibrix` | `1ec8682d` | 133 | 2.38 s | 3 | [Report](./BM-0604__vllm-project_aibrix.md) |
+| `BM-0605` | `B11` | `NVIDIA/TensorRT-LLM` | `22ff3d31` | 102 | 3.29 s | 0 | [Report](./BM-0605__NVIDIA_TensorRT-LLM.md) |
+| `BM-0606` | `B11` | `mlc-ai/mlc-llm` | `ca627482` | 20 | 465 ms | 0 | [Report](./BM-0606__mlc-ai_mlc-llm.md) |
+| `BM-0607` | `B11` | `TabbyML/tabby` | `21b29048` | 8 | 123 ms | 0 | [Report](./BM-0607__TabbyML_tabby.md) |
+| `BM-0608` | `B11` | `continuedev/continue` | `5522c6f4` | 171 | 1.63 s | 6 | [Report](./BM-0608__continuedev_continue.md) |
+| `BM-0609` | `B11` | `cline/cline` | `fa6a3452` | 0 | 16 ms | 0 | [Report](./BM-0609__cline_cline.md) |
+| `BM-0610` | `B11` | `RooCodeInc/Roo-Code` | `b867ec91` | 125 | 2.53 s | 24 | [Report](./BM-0610__RooCodeInc_Roo-Code.md) |
+| `BM-0611` | `B11` | `Aider-AI/aider` | `5dc9490b` | 111 | 1.37 s | 6 | [Report](./BM-0611__Aider-AI_aider.md) |
+| `BM-0612` | `B11` | `agno-agi/agno` | `6b8330b6` | 1,234 | 40.78 s | 31 | [Report](./BM-0612__agno-agi_agno.md) |
+| `BM-0613` | `B11` | `deepset-ai/haystack-experimental` | `ee2d8072` | 30 | 489 ms | 1 | [Report](./BM-0613__deepset-ai_haystack-experimental.md) |
+| `BM-0614` | `B11` | `browser-use/browser-use` | `f109c384` | 47 | 1.05 s | 1 | [Report](./BM-0614__browser-use_browser-use.md) |
+| `BM-0615` | `B11` | `firecrawl/firecrawl` | `60e708c9` | 226 | 12.11 s | 1 | [Report](./BM-0615__firecrawl_firecrawl.md) |
+| `BM-0616` | `B11` | `jina-ai/reader` | `a9c8d46c` | 3 | 556 ms | 1 | [Report](./BM-0616__jina-ai_reader.md) |
+| `BM-0617` | `B11` | `guardrails-ai/guardrails` | `06d0ff2c` | 179 | 1.68 s | 2 | [Report](./BM-0617__guardrails-ai_guardrails.md) |
+| `BM-0618` | `B11` | `NVIDIA-NeMo/Guardrails` | `b3d01089` | 524 | 3.81 s | 7 | [Report](./BM-0618__NVIDIA-NeMo_Guardrails.md) |
+| `BM-0619` | `B11` | `promptfoo/promptfoo` | `f132784e` | 236 | 2.98 s | 2 | [Report](./BM-0619__promptfoo_promptfoo.md) |
+| `BM-0620` | `B11` | `Azure/PyRIT` | `bec7cb5d` | 0 | 53 ms | 0 | [Report](./BM-0620__Azure_PyRIT.md) |
+| `BM-0621` | `B11` | `protectai/llm-guard` | `168c1034` | 159 | 442 ms | 0 | [Report](./BM-0621__protectai_llm-guard.md) |
+| `BM-0622` | `B11` | `modelcontextprotocol/java-sdk` | `6c0a020b` | 1 | 109 ms | 0 | [Report](./BM-0622__modelcontextprotocol_java-sdk.md) |
+| `BM-0623` | `B11` | `modelcontextprotocol/csharp-sdk` | `77d62a99` | 16 | 1.91 s | 0 | [Report](./BM-0623__modelcontextprotocol_csharp-sdk.md) |
