@@ -8,18 +8,18 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | :--- | :--- |
 | **Engine Version** | `ShellMind Guard v3.0.9` (`177` rules) |
 | **Binary SHA256** | `d833e7dbbdc7d2ab1d41604c389288f2dbb9b6d95cc219f90393d6d10ed65ea8` |
-| **Progress** | **0 / 1,015 (0.0%)** — `0` completed, `0` errors/timeouts, `1015` pending |
-| **Total Source Files Scanned** | **0** (`0` symbols, `0` graph edges) |
-| **Cumulative Scan Time** | **0 ms** |
-| **Total Findings (All Severities)** | **0** (`CRITICAL`: 0, `HIGH`: 0, `MEDIUM`: 0, `LOW`: 0, `INFO`: 0) |
-| **Zero-Finding Targets** | **0** / `0` completed |
-| **Last Updated** | `2026-12-04 19:36 UTC` |
+| **Progress** | **62 / 1,015 (6.1%)** — `62` completed, `0` errors/timeouts, `953` pending |
+| **Total Source Files Scanned** | **37,644** (`172,807` symbols, `1,201,186` graph edges) |
+| **Cumulative Scan Time** | **321.24 s** |
+| **Total Findings (All Severities)** | **1,924** (`CRITICAL`: 231, `HIGH`: 1,210, `MEDIUM`: 414, `LOW`: 69, `INFO`: 0) |
+| **Zero-Finding Targets** | **11** / `62` completed |
+| **Last Updated** | `2026-12-04 20:07 UTC` |
 
 ## Domain Overview (`D01`–`D11`)
 
 | Domain | Name | Targets | Done | Files | Findings | Zero-Finding | Index |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| `D01` | Web / App SAST & Auth | 186 | 0/186 | 0 | 0 | 0 | [INDEX](./reports/d01-web-sast-auth/INDEX.md) |
+| `D01` | Web / App SAST & Auth | 186 | 62/186 | 37,644 | 1,924 | 11 | [INDEX](./reports/d01-web-sast-auth/INDEX.md) |
 | `D02` | Cloud, IaC, K8s, CI/CD & Supply Chain | 122 | 0/122 | 0 | 0 | 0 | [INDEX](./reports/d02-cloud-iac-supply-chain/INDEX.md) |
 | `D03` | Web3 / Smart Contracts | 112 | 0/112 | 0 | 0 | 0 | [INDEX](./reports/d03-web3-smart-contracts/INDEX.md) |
 | `D04` | Memory, Systems & Formal Core | 112 | 0/112 | 0 | 0 | 0 | [INDEX](./reports/d04-memory-systems-formal/INDEX.md) |
@@ -35,7 +35,7 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 
 | Batch | Domain | Part | Mode | Targets | Completed | Status |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| `B01` | `D01` — Web / App SAST & Auth | 1/3 | `static` | 62 | 0/62 | Pending |
+| `B01` | `D01` — Web / App SAST & Auth | 1/3 | `static` | 62 | 62/62 | Done (62/62 ok) |
 | `B02` | `D01` — Web / App SAST & Auth | 2/3 | `static` | 62 | 0/62 | Pending |
 | `B03` | `D01` — Web / App SAST & Auth | 3/3 | `static` | 62 | 0/62 | Pending |
 | `B04` | `D02` — Cloud, IaC, K8s, CI/CD & Supply Chain | 1/2 | `static` | 61 | 0/61 | Pending |
@@ -52,6 +52,31 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | `B15` | `D09` — API: GraphQL, gRPC & WebSocket | 1/1 | `static` | 70 | 0/70 | Pending |
 | `B16` | `D10` — Mobile: Android, iOS & Flutter | 1/1 | `static` | 60 | 0/60 | Pending |
 | `B17` | `D11` — Live DAST, Network, TLS & Proxy | 1/1 | `live` | 58 | 0/58 | Pending |
+
+## Top Triggered Rules Across Completed Targets
+
+| Rule ID | Total Count |
+| :--- | :---: |
+| `SMG-XSS-001` | 167 |
+| `SMG-DEP-001` | 164 |
+| `SMG-CICD-002` | 155 |
+| `SMG-ENG-DEADLOCK` | 145 |
+| `SMG-ENG-LEAK` | 140 |
+| `SMG-CSRF-001` | 131 |
+| `SMG-CRYPTO-001` | 122 |
+| `SMG-FE-ERR` | 101 |
+| `SMG-AUTH-001` | 90 |
+| `SMG-PATH-001` | 84 |
+| `SMG-CFG-CRYPTO` | 83 |
+| `SMG-SQLI-001` | 56 |
+| `SMG-CMDI-001` | 52 |
+| `SMG-SSRF-REDIRECT` | 47 |
+| `SMG-CMDI-DESER` | 39 |
+| `SMG-STATE-001` | 34 |
+| `SMG-CFG-XXE` | 33 |
+| `SMG-AI-PICKLE-RCE` | 28 |
+| `SMG-CFG-COOKIE` | 28 |
+| `SMG-SQLI-MASS` | 23 |
 
 ## Methodology & Responsible Disclosure
 

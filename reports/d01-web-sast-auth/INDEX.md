@@ -1,74 +1,74 @@
 # D01 — Web / App SAST & Auth
 
 - **Engine:** ShellMind Guard `v3.0.9`
-- **Progress:** 0 / 186 (`0` ok, `0` failed/timeout)
-- **Files Scanned:** 0 | **Total Findings:** 0 | **Zero-Finding Targets:** 0
-- **Updated:** 2026-12-04 19:36 UTC
+- **Progress:** 62 / 186 (`62` ok, `0` failed/timeout)
+- **Files Scanned:** 37,644 | **Total Findings:** 1,924 | **Zero-Finding Targets:** 11
+- **Updated:** 2026-12-04 20:07 UTC
 
 | ID | Batch | Target | Commit | Files | Time | Findings | Report |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| `BM-0001` | `B01` | `OWASP-Benchmark/BenchmarkPython` | `-` | - | - | pending | - |
-| `BM-0002` | `B01` | `we45/Vulnerable-Flask-App` | `-` | - | - | pending | - |
-| `BM-0003` | `B01` | `tiangolo/fastapi` | `-` | - | - | pending | - |
-| `BM-0004` | `B01` | `django/django` | `-` | - | - | pending | - |
-| `BM-0005` | `B01` | `juice-shop/juice-shop` | `-` | - | - | pending | - |
-| `BM-0006` | `B01` | `OWASP/NodeGoat` | `-` | - | - | pending | - |
-| `BM-0007` | `B01` | `expressjs/express` | `-` | - | - | pending | - |
-| `BM-0008` | `B01` | `grafana/grafana` | `-` | - | - | pending | - |
-| `BM-0009` | `B01` | `vercel/next.js` | `-` | - | - | pending | - |
-| `BM-0010` | `B01` | `hashicorp/vault` | `-` | - | - | pending | - |
-| `BM-0011` | `B01` | `gin-gonic/gin` | `-` | - | - | pending | - |
-| `BM-0012` | `B01` | `gofiber/fiber` | `-` | - | - | pending | - |
-| `BM-0013` | `B01` | `go-gitea/gitea` | `-` | - | - | pending | - |
-| `BM-0014` | `B01` | `OWASP-Benchmark/BenchmarkJava` | `-` | - | - | pending | - |
-| `BM-0015` | `B01` | `WebGoat/WebGoat` | `-` | - | - | pending | - |
-| `BM-0016` | `B01` | `spring-projects/spring-security` | `-` | - | - | pending | - |
-| `BM-0017` | `B01` | `keycloak/keycloak` | `-` | - | - | pending | - |
-| `BM-0018` | `B01` | `actix/actix-web` | `-` | - | - | pending | - |
-| `BM-0019` | `B01` | `tokio-rs/axum` | `-` | - | - | pending | - |
-| `BM-0020` | `B01` | `rwf2/Rocket` | `-` | - | - | pending | - |
-| `BM-0021` | `B01` | `digininja/DVWA` | `-` | - | - | pending | - |
-| `BM-0022` | `B01` | `laravel/framework` | `-` | - | - | pending | - |
-| `BM-0023` | `B01` | `symfony/security-http` | `-` | - | - | pending | - |
-| `BM-0024` | `B01` | `OWASP/railsgoat` | `-` | - | - | pending | - |
-| `BM-0025` | `B01` | `heartcombo/devise` | `-` | - | - | pending | - |
-| `BM-0026` | `B01` | `sinatra/sinatra` | `-` | - | - | pending | - |
-| `BM-0027` | `B01` | `jerryhoff/WebGoat.NET` | `-` | - | - | pending | - |
-| `BM-0028` | `B01` | `dotnet/aspnetcore` | `-` | - | - | pending | - |
-| `BM-0029` | `B01` | `nestjs/nest` | `-` | - | - | pending | - |
-| `BM-0030` | `B01` | `fastify/fastify` | `-` | - | - | pending | - |
-| `BM-0031` | `B01` | `sveltejs/kit` | `-` | - | - | pending | - |
-| `BM-0032` | `B01` | `remix-run/react-router` | `-` | - | - | pending | - |
-| `BM-0033` | `B01` | `honojs/hono` | `-` | - | - | pending | - |
-| `BM-0034` | `B01` | `adonisjs/core` | `-` | - | - | pending | - |
-| `BM-0035` | `B01` | `strapi/strapi` | `-` | - | - | pending | - |
-| `BM-0036` | `B01` | `directus/directus` | `-` | - | - | pending | - |
-| `BM-0037` | `B01` | `n8n-io/n8n` | `-` | - | - | pending | - |
-| `BM-0038` | `B01` | `nocodb/nocodb` | `-` | - | - | pending | - |
-| `BM-0039` | `B01` | `calcom/cal.com` | `-` | - | - | pending | - |
-| `BM-0040` | `B01` | `labstack/echo` | `-` | - | - | pending | - |
-| `BM-0041` | `B01` | `go-chi/chi` | `-` | - | - | pending | - |
-| `BM-0042` | `B01` | `supabase/auth` | `-` | - | - | pending | - |
-| `BM-0043` | `B01` | `ory/hydra` | `-` | - | - | pending | - |
-| `BM-0044` | `B01` | `ory/kratos` | `-` | - | - | pending | - |
-| `BM-0045` | `B01` | `authelia/authelia` | `-` | - | - | pending | - |
-| `BM-0046` | `B01` | `mattermost/mattermost` | `-` | - | - | pending | - |
-| `BM-0047` | `B01` | `goauthentik/authentik` | `-` | - | - | pending | - |
-| `BM-0048` | `B01` | `pallets/flask` | `-` | - | - | pending | - |
-| `BM-0049` | `B01` | `encode/starlette` | `-` | - | - | pending | - |
-| `BM-0050` | `B01` | `saleor/saleor` | `-` | - | - | pending | - |
-| `BM-0051` | `B01` | `quarkusio/quarkus` | `-` | - | - | pending | - |
-| `BM-0052` | `B01` | `micronaut-projects/micronaut-security` | `-` | - | - | pending | - |
-| `BM-0053` | `B01` | `ktorio/ktor` | `-` | - | - | pending | - |
-| `BM-0054` | `B01` | `vapor/vapor` | `-` | - | - | pending | - |
-| `BM-0055` | `B01` | `discourse/discourse` | `-` | - | - | pending | - |
-| `BM-0056` | `B01` | `mastodon/mastodon` | `-` | - | - | pending | - |
-| `BM-0057` | `B01` | `wordpress/wordpress-develop` | `-` | - | - | pending | - |
-| `BM-0058` | `B01` | `nextcloud/server` | `-` | - | - | pending | - |
-| `BM-0059` | `B01` | `phoenixframework/phoenix` | `-` | - | - | pending | - |
-| `BM-0060` | `B01` | `bitwarden/server` | `-` | - | - | pending | - |
-| `BM-0061` | `B01` | `pocketbase/pocketbase` | `-` | - | - | pending | - |
-| `BM-0062` | `B01` | `gogs/gogs` | `-` | - | - | pending | - |
+| `BM-0001` | `B01` | `OWASP-Benchmark/BenchmarkPython` | `f1291485` | 1,258 | 5.20 s | 313 | [Report](./BM-0001__OWASP-Benchmark_BenchmarkPython.md) |
+| `BM-0002` | `B01` | `we45/Vulnerable-Flask-App` | `b6a4f97a` | 9 | 204 ms | 12 | [Report](./BM-0002__we45_Vulnerable-Flask-App.md) |
+| `BM-0003` | `B01` | `tiangolo/fastapi` | `8e36534d` | 718 | 3.02 s | 44 | [Report](./BM-0003__tiangolo_fastapi.md) |
+| `BM-0004` | `B01` | `django/django` | `6627fe51` | 152 | 1.70 s | 8 | [Report](./BM-0004__django_django.md) |
+| `BM-0005` | `B01` | `juice-shop/juice-shop` | `bbcf2697` | 677 | 6.67 s | 58 | [Report](./BM-0005__juice-shop_juice-shop.md) |
+| `BM-0006` | `B01` | `OWASP/NodeGoat` | `c5cb68a7` | 61 | 684 ms | 23 | [Report](./BM-0006__OWASP_NodeGoat.md) |
+| `BM-0007` | `B01` | `expressjs/express` | `43fca52d` | 152 | 745 ms | 0 | [Report](./BM-0007__expressjs_express.md) |
+| `BM-0008` | `B01` | `grafana/grafana` | `d5220098` | 693 | 5.67 s | 32 | [Report](./BM-0008__grafana_grafana.md) |
+| `BM-0009` | `B01` | `vercel/next.js` | `b235f788` | 531 | 10.81 s | 24 | [Report](./BM-0009__vercel_next.js.md) |
+| `BM-0010` | `B01` | `hashicorp/vault` | `e2c16192` | 4,610 | 43.96 s | 328 | [Report](./BM-0010__hashicorp_vault.md) |
+| `BM-0011` | `B01` | `gin-gonic/gin` | `eb4d4b52` | 72 | 632 ms | 5 | [Report](./BM-0011__gin-gonic_gin.md) |
+| `BM-0012` | `B01` | `gofiber/fiber` | `2cb1d65a` | 274 | 4.16 s | 26 | [Report](./BM-0012__gofiber_fiber.md) |
+| `BM-0013` | `B01` | `go-gitea/gitea` | `a7794538` | 881 | 10.44 s | 14 | [Report](./BM-0013__go-gitea_gitea.md) |
+| `BM-0014` | `B01` | `OWASP-Benchmark/BenchmarkJava` | `cf1a3e95` | 2,820 | 12.89 s | 243 | [Report](./BM-0014__OWASP-Benchmark_BenchmarkJava.md) |
+| `BM-0015` | `B01` | `WebGoat/WebGoat` | `65e84bfd` | 635 | 20.75 s | 50 | [Report](./BM-0015__WebGoat_WebGoat.md) |
+| `BM-0016` | `B01` | `spring-projects/spring-security` | `e600dcdc` | 3,300 | 23.75 s | 26 | [Report](./BM-0016__spring-projects_spring-security.md) |
+| `BM-0017` | `B01` | `keycloak/keycloak` | `c41e335a` | 1,632 | 12.49 s | 14 | [Report](./BM-0017__keycloak_keycloak.md) |
+| `BM-0018` | `B01` | `actix/actix-web` | `7cc312d6` | 367 | 3.25 s | 49 | [Report](./BM-0018__actix_actix-web.md) |
+| `BM-0019` | `B01` | `tokio-rs/axum` | `42236ec2` | 405 | 4.23 s | 26 | [Report](./BM-0019__tokio-rs_axum.md) |
+| `BM-0020` | `B01` | `rwf2/Rocket` | `0ca096f7` | 566 | 10.03 s | 10 | [Report](./BM-0020__rwf2_Rocket.md) |
+| `BM-0021` | `B01` | `digininja/DVWA` | `502ac150` | 195 | 732 ms | 45 | [Report](./BM-0021__digininja_DVWA.md) |
+| `BM-0022` | `B01` | `laravel/framework` | `1b57d01a` | 308 | 2.25 s | 2 | [Report](./BM-0022__laravel_framework.md) |
+| `BM-0023` | `B01` | `symfony/security-http` | `3c58abdb` | 192 | 614 ms | 0 | [Report](./BM-0023__symfony_security-http.md) |
+| `BM-0024` | `B01` | `OWASP/railsgoat` | `f5951f13` | 124 | 1.33 s | 18 | [Report](./BM-0024__OWASP_railsgoat.md) |
+| `BM-0025` | `B01` | `heartcombo/devise` | `05811fb8` | 152 | 470 ms | 2 | [Report](./BM-0025__heartcombo_devise.md) |
+| `BM-0026` | `B01` | `sinatra/sinatra` | `2e3f7913` | 89 | 487 ms | 8 | [Report](./BM-0026__sinatra_sinatra.md) |
+| `BM-0027` | `B01` | `jerryhoff/WebGoat.NET` | `1c6cab19` | 169 | 985 ms | 4 | [Report](./BM-0027__jerryhoff_WebGoat.NET.md) |
+| `BM-0028` | `B01` | `dotnet/aspnetcore` | `d9f12370` | 510 | 1.68 s | 4 | [Report](./BM-0028__dotnet_aspnetcore.md) |
+| `BM-0029` | `B01` | `nestjs/nest` | `18326f41` | 425 | 1.74 s | 0 | [Report](./BM-0029__nestjs_nest.md) |
+| `BM-0030` | `B01` | `fastify/fastify` | `34402707` | 139 | 1.46 s | 1 | [Report](./BM-0030__fastify_fastify.md) |
+| `BM-0031` | `B01` | `sveltejs/kit` | `e05a2ac5` | 379 | 2.38 s | 3 | [Report](./BM-0031__sveltejs_kit.md) |
+| `BM-0032` | `B01` | `remix-run/react-router` | `84134255` | 76 | 3.25 s | 16 | [Report](./BM-0032__remix-run_react-router.md) |
+| `BM-0033` | `B01` | `honojs/hono` | `717dc17c` | 270 | 1.20 s | 1 | [Report](./BM-0033__honojs_hono.md) |
+| `BM-0034` | `B01` | `adonisjs/core` | `75708040` | 150 | 706 ms | 3 | [Report](./BM-0034__adonisjs_core.md) |
+| `BM-0035` | `B01` | `strapi/strapi` | `231b9848` | 688 | 4.07 s | 3 | [Report](./BM-0035__strapi_strapi.md) |
+| `BM-0036` | `B01` | `directus/directus` | `2395bac5` | 872 | 3.96 s | 55 | [Report](./BM-0036__directus_directus.md) |
+| `BM-0037` | `B01` | `n8n-io/n8n` | `0f614731` | 3,218 | 27.84 s | 67 | [Report](./BM-0037__n8n-io_n8n.md) |
+| `BM-0038` | `B01` | `nocodb/nocodb` | `a9399419` | 1,478 | 24.91 s | 72 | [Report](./BM-0038__nocodb_nocodb.md) |
+| `BM-0039` | `B01` | `calcom/cal.com` | `ae027bb7` | 439 | 1.63 s | 3 | [Report](./BM-0039__calcom_cal.com.md) |
+| `BM-0040` | `B01` | `labstack/echo` | `59aacddc` | 58 | 696 ms | 0 | [Report](./BM-0040__labstack_echo.md) |
+| `BM-0041` | `B01` | `go-chi/chi` | `c64ed7d6` | 64 | 345 ms | 0 | [Report](./BM-0041__go-chi_chi.md) |
+| `BM-0042` | `B01` | `supabase/auth` | `0c8e2523` | 350 | 1.99 s | 12 | [Report](./BM-0042__supabase_auth.md) |
+| `BM-0043` | `B01` | `ory/hydra` | `4174065f` | 130 | 549 ms | 2 | [Report](./BM-0043__ory_hydra.md) |
+| `BM-0044` | `B01` | `ory/kratos` | `b86338da` | 749 | 1.80 s | 2 | [Report](./BM-0044__ory_kratos.md) |
+| `BM-0045` | `B01` | `authelia/authelia` | `f2cfc5ac` | 112 | 1.01 s | 1 | [Report](./BM-0045__authelia_authelia.md) |
+| `BM-0046` | `B01` | `mattermost/mattermost` | `a3c9fb48` | 479 | 13.09 s | 21 | [Report](./BM-0046__mattermost_mattermost.md) |
+| `BM-0047` | `B01` | `goauthentik/authentik` | `a00bfafe` | 241 | 4.15 s | 4 | [Report](./BM-0047__goauthentik_authentik.md) |
+| `BM-0048` | `B01` | `pallets/flask` | `49943b5a` | 24 | 411 ms | 1 | [Report](./BM-0048__pallets_flask.md) |
+| `BM-0049` | `B01` | `encode/starlette` | `3b1f01ec` | 36 | 436 ms | 0 | [Report](./BM-0049__encode_starlette.md) |
+| `BM-0050` | `B01` | `saleor/saleor` | `f2f4d444` | 431 | 1.22 s | 0 | [Report](./BM-0050__saleor_saleor.md) |
+| `BM-0051` | `B01` | `quarkusio/quarkus` | `ffc3bce5` | 341 | 2.83 s | 1 | [Report](./BM-0051__quarkusio_quarkus.md) |
+| `BM-0052` | `B01` | `micronaut-projects/micronaut-security` | `03ad90c8` | 1,018 | 2.93 s | 3 | [Report](./BM-0052__micronaut-projects_micronaut-security.md) |
+| `BM-0053` | `B01` | `ktorio/ktor` | `9ea65992` | 342 | 1.67 s | 0 | [Report](./BM-0053__ktorio_ktor.md) |
+| `BM-0054` | `B01` | `vapor/vapor` | `098aabfe` | 175 | 1.28 s | 0 | [Report](./BM-0054__vapor_vapor.md) |
+| `BM-0055` | `B01` | `discourse/discourse` | `f35705ef` | 188 | 2.77 s | 134 | [Report](./BM-0055__discourse_discourse.md) |
+| `BM-0056` | `B01` | `mastodon/mastodon` | `230877f6` | 458 | 1.71 s | 10 | [Report](./BM-0056__mastodon_mastodon.md) |
+| `BM-0057` | `B01` | `wordpress/wordpress-develop` | `95c9c299` | 168 | 7.17 s | 101 | [Report](./BM-0057__wordpress_wordpress-develop.md) |
+| `BM-0058` | `B01` | `nextcloud/server` | `bb9413c2` | 91 | 536 ms | 1 | [Report](./BM-0058__nextcloud_server.md) |
+| `BM-0059` | `B01` | `phoenixframework/phoenix` | `bbbf31dd` | 0 | 17 ms | 0 | [Report](./BM-0059__phoenixframework_phoenix.md) |
+| `BM-0060` | `B01` | `bitwarden/server` | `0e8ae55e` | 2,304 | 7.32 s | 14 | [Report](./BM-0060__bitwarden_server.md) |
+| `BM-0061` | `B01` | `pocketbase/pocketbase` | `7f2773ec` | 116 | 2.27 s | 5 | [Report](./BM-0061__pocketbase_pocketbase.md) |
+| `BM-0062` | `B01` | `gogs/gogs` | `43bf2190` | 83 | 2.09 s | 0 | [Report](./BM-0062__gogs_gogs.md) |
 | `BM-0063` | `B02` | `TryGhost/Ghost` | `-` | - | - | pending | - |
 | `BM-0064` | `B02` | `outline/outline` | `-` | - | - | pending | - |
 | `BM-0065` | `B02` | `appwrite/appwrite` | `-` | - | - | pending | - |
