@@ -1,9 +1,9 @@
 # D04 — Memory, Systems & Formal Core
 
 - **Engine:** ShellMind Guard `v3.0.9`
-- **Progress:** 56 / 112 (`56` ok, `0` failed/timeout)
-- **Files Scanned:** 18,492 | **Total Findings:** 3,696 | **Zero-Finding Targets:** 5
-- **Updated:** 2026-12-04 21:19 UTC
+- **Progress:** 112 / 112 (`112` ok, `0` failed/timeout)
+- **Files Scanned:** 26,427 | **Total Findings:** 4,940 | **Zero-Finding Targets:** 17
+- **Updated:** 2026-12-04 21:25 UTC
 
 | ID | Batch | Target | Commit | Files | Time | Findings | Report |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -63,59 +63,59 @@
 | `BM-0474` | `B08` | `etcd-io/etcd` | `ba12fade` | 131 | 1.55 s | 4 | [Report](./BM-0474__etcd-io_etcd.md) |
 | `BM-0475` | `B08` | `shadowsocks/shadowsocks-rust` | `e697eb29` | 55 | 710 ms | 5 | [Report](./BM-0475__shadowsocks_shadowsocks-rust.md) |
 | `BM-0476` | `B08` | `tailscale/tailscale` | `83c76880` | 82 | 1.96 s | 7 | [Report](./BM-0476__tailscale_tailscale.md) |
-| `BM-0477` | `B09` | `libjpeg-turbo/libjpeg-turbo` | `-` | - | - | pending | - |
-| `BM-0478` | `B09` | `webmproject/libwebp` | `-` | - | - | pending | - |
-| `BM-0479` | `B09` | `videolan/dav1d` | `-` | - | - | pending | - |
-| `BM-0480` | `B09` | `xiph/opus` | `-` | - | - | pending | - |
-| `BM-0481` | `B09` | `libsdl-org/SDL` | `-` | - | - | pending | - |
-| `BM-0482` | `B09` | `glfw/glfw` | `-` | - | - | pending | - |
-| `BM-0483` | `B09` | `the-tcpdump-group/libpcap` | `-` | - | - | pending | - |
-| `BM-0484` | `B09` | `the-tcpdump-group/tcpdump` | `-` | - | - | pending | - |
-| `BM-0485` | `B09` | `wireshark/wireshark` | `-` | - | - | pending | - |
-| `BM-0486` | `B09` | `isc-projects/bind9` | `-` | - | - | pending | - |
-| `BM-0487` | `B09` | `NLnetLabs/unbound` | `-` | - | - | pending | - |
-| `BM-0488` | `B09` | `coredns/coredns` | `-` | - | - | pending | - |
-| `BM-0489` | `B09` | `PowerDNS/pdns` | `-` | - | - | pending | - |
-| `BM-0490` | `B09` | `squid-cache/squid` | `-` | - | - | pending | - |
-| `BM-0491` | `B09` | `apache/httpd` | `-` | - | - | pending | - |
-| `BM-0492` | `B09` | `apache/trafficserver` | `-` | - | - | pending | - |
-| `BM-0493` | `B09` | `eclipse-mosquitto/mosquitto` | `-` | - | - | pending | - |
-| `BM-0494` | `B09` | `nanomq/nanomq` | `-` | - | - | pending | - |
-| `BM-0495` | `B09` | `zeromq/libzmq` | `-` | - | - | pending | - |
-| `BM-0496` | `B09` | `capnproto/capnproto` | `-` | - | - | pending | - |
-| `BM-0497` | `B09` | `google/flatbuffers` | `-` | - | - | pending | - |
-| `BM-0498` | `B09` | `meta/folly` | `-` | - | - | pending | - |
-| `BM-0499` | `B09` | `abseil/abseil-cpp` | `-` | - | - | pending | - |
-| `BM-0500` | `B09` | `boostorg/beast` | `-` | - | - | pending | - |
-| `BM-0501` | `B09` | `cloudflare/pingora` | `-` | - | - | pending | - |
-| `BM-0502` | `B09` | `redpanda-data/redpanda` | `-` | - | - | pending | - |
-| `BM-0503` | `B09` | `rust-lang/miri` | `-` | - | - | pending | - |
-| `BM-0504` | `B09` | `BurntSushi/ripgrep` | `-` | - | - | pending | - |
-| `BM-0505` | `B09` | `neovim/neovim` | `-` | - | - | pending | - |
-| `BM-0506` | `B09` | `tmux/tmux` | `-` | - | - | pending | - |
-| `BM-0507` | `B09` | `zsh-users/zsh` | `-` | - | - | pending | - |
-| `BM-0508` | `B09` | `fish-shell/fish-shell` | `-` | - | - | pending | - |
-| `BM-0509` | `B09` | `nushell/nushell` | `-` | - | - | pending | - |
-| `BM-0510` | `B09` | `alacritty/alacritty` | `-` | - | - | pending | - |
-| `BM-0511` | `B09` | `wezterm/wezterm` | `-` | - | - | pending | - |
-| `BM-0512` | `B09` | `sharkdp/fd` | `-` | - | - | pending | - |
-| `BM-0513` | `B09` | `sharkdp/bat` | `-` | - | - | pending | - |
-| `BM-0514` | `B09` | `jqlang/jq` | `-` | - | - | pending | - |
-| `BM-0515` | `B09` | `BurntSushi/regex` | `-` | - | - | pending | - |
-| `BM-0516` | `B09` | `mikefarah/yq` | `-` | - | - | pending | - |
-| `BM-0517` | `B09` | `json-c/json-c` | `-` | - | - | pending | - |
-| `BM-0518` | `B09` | `DaveGamble/cJSON` | `-` | - | - | pending | - |
-| `BM-0519` | `B09` | `Tencent/rapidjson` | `-` | - | - | pending | - |
-| `BM-0520` | `B09` | `google/brotli` | `-` | - | - | pending | - |
-| `BM-0521` | `B09` | `openresty/lua-nginx-module` | `-` | - | - | pending | - |
-| `BM-0522` | `B09` | `h2o/h2o` | `-` | - | - | pending | - |
-| `BM-0523` | `B09` | `nghttp2/nghttp2` | `-` | - | - | pending | - |
-| `BM-0524` | `B09` | `cloudflare/quiche` | `-` | - | - | pending | - |
-| `BM-0525` | `B09` | `quinn-rs/quinn` | `-` | - | - | pending | - |
-| `BM-0526` | `B09` | `hyperium/h2` | `-` | - | - | pending | - |
-| `BM-0527` | `B09` | `hyperium/h3` | `-` | - | - | pending | - |
-| `BM-0528` | `B09` | `tokio-rs/mio` | `-` | - | - | pending | - |
-| `BM-0529` | `B09` | `crossbeam-rs/crossbeam` | `-` | - | - | pending | - |
-| `BM-0530` | `B09` | `rayon-rs/rayon` | `-` | - | - | pending | - |
-| `BM-0531` | `B09` | `apache/arrow-rs` | `-` | - | - | pending | - |
-| `BM-0532` | `B09` | `apache/datafusion` | `-` | - | - | pending | - |
+| `BM-0477` | `B09` | `libjpeg-turbo/libjpeg-turbo` | `cc3306d0` | 239 | 4.32 s | 55 | [Report](./BM-0477__libjpeg-turbo_libjpeg-turbo.md) |
+| `BM-0478` | `B09` | `webmproject/libwebp` | `7d2ef0b3` | 93 | 2.10 s | 2 | [Report](./BM-0478__webmproject_libwebp.md) |
+| `BM-0479` | `B09` | `videolan/dav1d` | `61500164` | 144 | 2.08 s | 16 | [Report](./BM-0479__videolan_dav1d.md) |
+| `BM-0480` | `B09` | `xiph/opus` | `de57d490` | 123 | 2.37 s | 24 | [Report](./BM-0480__xiph_opus.md) |
+| `BM-0481` | `B09` | `libsdl-org/SDL` | `6d9f2a28` | 509 | 7.56 s | 13 | [Report](./BM-0481__libsdl-org_SDL.md) |
+| `BM-0482` | `B09` | `glfw/glfw` | `92dcf4ce` | 53 | 2.17 s | 19 | [Report](./BM-0482__glfw_glfw.md) |
+| `BM-0483` | `B09` | `the-tcpdump-group/libpcap` | `ed9ba26c` | 159 | 2.10 s | 54 | [Report](./BM-0483__the-tcpdump-group_libpcap.md) |
+| `BM-0484` | `B09` | `the-tcpdump-group/tcpdump` | `10721b6c` | 256 | 2.76 s | 15 | [Report](./BM-0484__the-tcpdump-group_tcpdump.md) |
+| `BM-0485` | `B09` | `wireshark/wireshark` | `d5f97cc9` | 3 | 867 ms | 1 | [Report](./BM-0485__wireshark_wireshark.md) |
+| `BM-0486` | `B09` | `isc-projects/bind9` | `9e36aa92` | 408 | 5.21 s | 46 | [Report](./BM-0486__isc-projects_bind9.md) |
+| `BM-0487` | `B09` | `NLnetLabs/unbound` | `fb0e07fa` | 35 | 1.44 s | 16 | [Report](./BM-0487__NLnetLabs_unbound.md) |
+| `BM-0488` | `B09` | `coredns/coredns` | `2f8e9a14` | 345 | 1.93 s | 8 | [Report](./BM-0488__coredns_coredns.md) |
+| `BM-0489` | `B09` | `PowerDNS/pdns` | `b018089a` | 767 | 29.93 s | 87 | [Report](./BM-0489__PowerDNS_pdns.md) |
+| `BM-0490` | `B09` | `squid-cache/squid` | `76d81316` | 138 | 876 ms | 32 | [Report](./BM-0490__squid-cache_squid.md) |
+| `BM-0491` | `B09` | `apache/httpd` | `464fdab8` | 132 | 3.02 s | 35 | [Report](./BM-0491__apache_httpd.md) |
+| `BM-0492` | `B09` | `apache/trafficserver` | `1b28600a` | 85 | 3.27 s | 12 | [Report](./BM-0492__apache_trafficserver.md) |
+| `BM-0493` | `B09` | `eclipse-mosquitto/mosquitto` | `6e68a2bd` | 92 | 1.40 s | 7 | [Report](./BM-0493__eclipse-mosquitto_mosquitto.md) |
+| `BM-0494` | `B09` | `nanomq/nanomq` | `4fc0dcfb` | 55 | 909 ms | 44 | [Report](./BM-0494__nanomq_nanomq.md) |
+| `BM-0495` | `B09` | `zeromq/libzmq` | `46493370` | 278 | 3.19 s | 73 | [Report](./BM-0495__zeromq_libzmq.md) |
+| `BM-0496` | `B09` | `capnproto/capnproto` | `fe79d191` | 54 | 4.91 s | 0 | [Report](./BM-0496__capnproto_capnproto.md) |
+| `BM-0497` | `B09` | `google/flatbuffers` | `5eb190f0` | 208 | 5.64 s | 19 | [Report](./BM-0497__google_flatbuffers.md) |
+| `BM-0498` | `B09` | `meta/folly` | `edf4ac3b` | 385 | 6.49 s | 10 | [Report](./BM-0498__meta_folly.md) |
+| `BM-0499` | `B09` | `abseil/abseil-cpp` | `f99417ba` | 150 | 2.25 s | 17 | [Report](./BM-0499__abseil_abseil-cpp.md) |
+| `BM-0500` | `B09` | `boostorg/beast` | `94fc9398` | 86 | 787 ms | 3 | [Report](./BM-0500__boostorg_beast.md) |
+| `BM-0501` | `B09` | `cloudflare/pingora` | `4aa2e5ab` | 122 | 2.91 s | 3 | [Report](./BM-0501__cloudflare_pingora.md) |
+| `BM-0502` | `B09` | `redpanda-data/redpanda` | `d9944871` | 476 | 3.93 s | 0 | [Report](./BM-0502__redpanda-data_redpanda.md) |
+| `BM-0503` | `B09` | `rust-lang/miri` | `195a1d6f` | 186 | 4.00 s | 6 | [Report](./BM-0503__rust-lang_miri.md) |
+| `BM-0504` | `B09` | `BurntSushi/ripgrep` | `3e85c6c1` | 10 | 633 ms | 0 | [Report](./BM-0504__BurntSushi_ripgrep.md) |
+| `BM-0505` | `B09` | `neovim/neovim` | `9ac77ca7` | 40 | 938 ms | 15 | [Report](./BM-0505__neovim_neovim.md) |
+| `BM-0506` | `B09` | `tmux/tmux` | `11227a82` | 668 | 7.63 s | 65 | [Report](./BM-0506__tmux_tmux.md) |
+| `BM-0507` | `B09` | `zsh-users/zsh` | `19118de9` | 104 | 6.14 s | 333 | [Report](./BM-0507__zsh-users_zsh.md) |
+| `BM-0508` | `B09` | `fish-shell/fish-shell` | `be73ed49` | 209 | 6.54 s | 7 | [Report](./BM-0508__fish-shell_fish-shell.md) |
+| `BM-0509` | `B09` | `nushell/nushell` | `b707d49b` | 21 | 1.01 s | 0 | [Report](./BM-0509__nushell_nushell.md) |
+| `BM-0510` | `B09` | `alacritty/alacritty` | `e6b67c3a` | 24 | 1.22 s | 5 | [Report](./BM-0510__alacritty_alacritty.md) |
+| `BM-0511` | `B09` | `wezterm/wezterm` | `a8bf87e5` | 20 | 587 ms | 0 | [Report](./BM-0511__wezterm_wezterm.md) |
+| `BM-0512` | `B09` | `sharkdp/fd` | `e6d20995` | 23 | 274 ms | 0 | [Report](./BM-0512__sharkdp_fd.md) |
+| `BM-0513` | `B09` | `sharkdp/bat` | `384e6667` | 94 | 1.30 s | 0 | [Report](./BM-0513__sharkdp_bat.md) |
+| `BM-0514` | `B09` | `jqlang/jq` | `2b0e51cf` | 43 | 1.10 s | 10 | [Report](./BM-0514__jqlang_jq.md) |
+| `BM-0515` | `B09` | `BurntSushi/regex` | `c9f1a227` | 0 | 72 ms | 0 | [Report](./BM-0515__BurntSushi_regex.md) |
+| `BM-0516` | `B09` | `mikefarah/yq` | `e1e216a3` | 152 | 1.33 s | 3 | [Report](./BM-0516__mikefarah_yq.md) |
+| `BM-0517` | `B09` | `json-c/json-c` | `114482c9` | 90 | 583 ms | 25 | [Report](./BM-0517__json-c_json-c.md) |
+| `BM-0518` | `B09` | `DaveGamble/cJSON` | `6d9f2443` | 86 | 679 ms | 11 | [Report](./BM-0518__DaveGamble_cJSON.md) |
+| `BM-0519` | `B09` | `Tencent/rapidjson` | `297637bc` | 38 | 1.48 s | 2 | [Report](./BM-0519__Tencent_rapidjson.md) |
+| `BM-0520` | `B09` | `google/brotli` | `717514a6` | 13 | 403 ms | 2 | [Report](./BM-0520__google_brotli.md) |
+| `BM-0521` | `B09` | `openresty/lua-nginx-module` | `f75a21f2` | 129 | 2.13 s | 4 | [Report](./BM-0521__openresty_lua-nginx-module.md) |
+| `BM-0522` | `B09` | `h2o/h2o` | `18a1f0f0` | 17 | 794 ms | 25 | [Report](./BM-0522__h2o_h2o.md) |
+| `BM-0523` | `B09` | `nghttp2/nghttp2` | `1c993b06` | 54 | 1.07 s | 7 | [Report](./BM-0523__nghttp2_nghttp2.md) |
+| `BM-0524` | `B09` | `cloudflare/quiche` | `499e8a28` | 65 | 7.17 s | 47 | [Report](./BM-0524__cloudflare_quiche.md) |
+| `BM-0525` | `B09` | `quinn-rs/quinn` | `6d92cde1` | 53 | 1.52 s | 0 | [Report](./BM-0525__quinn-rs_quinn.md) |
+| `BM-0526` | `B09` | `hyperium/h2` | `025dae27` | 18 | 2.38 s | 1 | [Report](./BM-0526__hyperium_h2.md) |
+| `BM-0527` | `B09` | `hyperium/h3` | `84856726` | 51 | 704 ms | 0 | [Report](./BM-0527__hyperium_h3.md) |
+| `BM-0528` | `B09` | `tokio-rs/mio` | `101e5b7c` | 41 | 432 ms | 1 | [Report](./BM-0528__tokio-rs_mio.md) |
+| `BM-0529` | `B09` | `crossbeam-rs/crossbeam` | `166832b4` | 27 | 1.42 s | 16 | [Report](./BM-0529__crossbeam-rs_crossbeam.md) |
+| `BM-0530` | `B09` | `rayon-rs/rayon` | `599425d4` | 25 | 499 ms | 0 | [Report](./BM-0530__rayon-rs_rayon.md) |
+| `BM-0531` | `B09` | `apache/arrow-rs` | `e4920d88` | 207 | 6.09 s | 48 | [Report](./BM-0531__apache_arrow-rs.md) |
+| `BM-0532` | `B09` | `apache/datafusion` | `fc0a4edc` | 32 | 1.61 s | 0 | [Report](./BM-0532__apache_datafusion.md) |
