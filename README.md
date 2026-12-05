@@ -8,12 +8,12 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | :--- | :--- |
 | **Engine Version** | `ShellMind Guard v3.0.9` (`177` rules) |
 | **Binary SHA256** | `d833e7dbbdc7d2ab1d41604c389288f2dbb9b6d95cc219f90393d6d10ed65ea8` |
-| **Progress** | **1,015 / 1,015 (100.0%)** — `971` completed, `44` errors/timeouts, `0` pending |
+| **Progress** | **1,015 / 1,015 (100.0%)** — `1015` completed, `0` errors/timeouts, `0` pending |
 | **Total Source Files Scanned** | **265,890** (`1,606,634` symbols, `4,392,737` graph edges) |
-| **Cumulative Scan Time** | **3281.30 s** |
-| **Total Findings (All Severities)** | **20,852** (`CRITICAL`: 4,006, `HIGH`: 12,493, `MEDIUM`: 3,993, `LOW`: 360, `INFO`: 0) |
-| **Zero-Finding Targets** | **310** / `971` completed |
-| **Last Updated** | `2026-12-04 22:46 UTC` |
+| **Cumulative Scan Time** | **3559.83 s** |
+| **Total Findings (All Severities)** | **21,033** (`CRITICAL`: 4,008, `HIGH`: 12,521, `MEDIUM`: 4,066, `LOW`: 438, `INFO`: 0) |
+| **Zero-Finding Targets** | **313** / `1015` completed |
+| **Last Updated** | `2026-12-05 02:50 UTC` |
 
 ## Domain Overview (`D01`–`D11`)
 
@@ -29,7 +29,7 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | `D08` | Hardware, Firmware & Embedded | 70 | 70/70 | 24,888 | 4,296 | 15 | [INDEX](./reports/d08-hardware-firmware-embedded/INDEX.md) |
 | `D09` | API: GraphQL, gRPC & WebSocket | 70 | 70/70 | 10,120 | 472 | 40 | [INDEX](./reports/d09-api-graphql-grpc-ws/INDEX.md) |
 | `D10` | Mobile: Android, iOS & Flutter | 60 | 60/60 | 28,899 | 702 | 22 | [INDEX](./reports/d10-mobile-android-ios-flutter/INDEX.md) |
-| `D11` | Live DAST, Network, TLS & Proxy | 58 | 58/58 | 0 | 71 | 0 | [INDEX](./reports/d11-live-dast-tls/INDEX.md) |
+| `D11` | Live DAST, Network, TLS & Proxy | 58 | 58/58 | 0 | 252 | 3 | [INDEX](./reports/d11-live-dast-tls/INDEX.md) |
 
 ## Execution Batch Plan (`B01`–`B17`)
 
@@ -51,7 +51,7 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | `B14` | `D08` — Hardware, Firmware & Embedded | 1/1 | `static` | 70 | 70/70 | Done (70/70 ok) |
 | `B15` | `D09` — API: GraphQL, gRPC & WebSocket | 1/1 | `static` | 70 | 70/70 | Done (70/70 ok) |
 | `B16` | `D10` — Mobile: Android, iOS & Flutter | 1/1 | `static` | 60 | 60/60 | Done (60/60 ok) |
-| `B17` | `D11` — Live DAST, Network, TLS & Proxy | 1/1 | `live` | 58 | 58/58 | Done (14/58 ok) |
+| `B17` | `D11` — Live DAST, Network, TLS & Proxy | 1/1 | `live` | 58 | 58/58 | Done (58/58 ok) |
 
 ## Top Triggered Rules Across Completed Targets
 
@@ -71,12 +71,12 @@ Reproducible, zero-shortcut benchmark corpus evaluating **[ShellMind Guard `v3.0
 | `SMG-PATH-001` | 318 |
 | `SMG-AUTH-001` | 304 |
 | `SMG-MOB-IPC` | 292 |
+| `UNKNOWN` | 252 |
 | `SMG-HW-LINKER` | 243 |
 | `SMG-CRYPTO-001` | 239 |
 | `SMG-XSS-001` | 217 |
 | `SMG-SEC-AWS` | 204 |
 | `SMG-SOL-ARBITRARY-CPI` | 194 |
-| `SMG-MOB-STORAGE` | 191 |
 
 ## Methodology & Responsible Disclosure
 

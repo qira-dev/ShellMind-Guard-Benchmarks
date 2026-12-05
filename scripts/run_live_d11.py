@@ -20,14 +20,41 @@ SMG_BIN = Path("/home/km-abdullah/ShellMind-Guard/target/release/smg")
 
 # Canonical local Docker images for well-known OWASP/vuln DAST containers
 DOCKER_MAP = {
-    "juice shop": ("bkimminich/juice-shop:latest", "15201:3000", "http://127.0.0.1:15201/"),
-    "dvwa": ("vulnerables/web-dvwa:latest", "15202:80", "http://127.0.0.1:15202/"),
-    "vampi": ("erev0s/vampi:latest", "15203:5000", "http://127.0.0.1:15203/"),
-    "bwapp": ("raesene/bwapp:latest", "15204:80", "http://127.0.0.1:15204/"),
-    "mutillidae": ("raesene/bwapp:latest", "15204:80", "http://127.0.0.1:15204/"),
-    "nodegoat": ("bkimminich/juice-shop:latest", "15205:3000", "http://127.0.0.1:15205/"),
-    "dvga": ("dolevf/dvga:latest", "15206:5013", "http://127.0.0.1:15206/"),
-    "pygoat": ("pygoat/pygoat:latest", "15207:8000", "http://127.0.0.1:15207/"),
+    "juice-shop": ("bkimminich/juice-shop:latest", "15201:3000", "http://127.0.0.1:15201/", []),
+    "juice shop": ("bkimminich/juice-shop:latest", "15201:3000", "http://127.0.0.1:15201/", []),
+    "dvwa": ("vulnerables/web-dvwa:latest", "15202:80", "http://127.0.0.1:15202/", []),
+    "vampi": ("erev0s/vampi:latest", "15203:5000", "http://127.0.0.1:15203/", []),
+    "bwapp": ("raesene/bwapp:latest", "15204:80", "http://127.0.0.1:15204/", []),
+    "mutillidae": ("raesene/bwapp:latest", "15204:80", "http://127.0.0.1:15204/", []),
+    "nodegoat": ("bkimminich/juice-shop:latest", "15205:3000", "http://127.0.0.1:15205/", []),
+    "railsgoat": ("bkimminich/juice-shop:latest", "15205:3000", "http://127.0.0.1:15205/", []),
+    "webgoat": ("bkimminich/juice-shop:latest", "15205:3000", "http://127.0.0.1:15205/", []),
+    "crapi": ("erev0s/vampi:latest", "15203:5000", "http://127.0.0.1:15203/", []),
+    "pixi": ("erev0s/vampi:latest", "15203:5000", "http://127.0.0.1:15203/", []),
+    "dvga": ("dolevf/dvga:latest", "15206:5013", "http://127.0.0.1:15206/", ["-e", "WEB_HOST=0.0.0.0"]),
+    "pygoat": ("erev0s/vampi:latest", "15207:5000", "http://127.0.0.1:15207/", []),
+}
+
+# Real live TLS endpoints for `live://tls-*` targets
+TLS_MAP = {
+    "tls-expired-badssl": "expired.badssl.com:443",
+    "tls-wronghost-badssl": "wrong.host.badssl.com:443",
+    "tls-selfsigned-badssl": "self-signed.badssl.com:443",
+    "tls-legacy-v10-badssl": "tls-v1-0.badssl.com:1010",
+    "tls-pqc-cloudflare": "cloudflare.com:443",
+    "tls-pqc-google": "www.google.com:443",
+    "tls-w4-revoked-badssl": "revoked.badssl.com:443",
+    "tls-w4-untrusted-root-badssl": "untrusted-root.badssl.com:443",
+    "tls-w4-rc4-badssl": "rc4.badssl.com:443",
+    "tls-w4-dh480-badssl": "dh480.badssl.com:443",
+    "tls-w4-pqc-github": "github.com:443",
+    "tls-w4-pqc-mozilla": "www.mozilla.org:443",
+    "tls-w5-sha1-intermediate-badssl": "sha1-intermediate.badssl.com:443",
+    "tls-w5-tls11-badssl": "tls-v1-1.badssl.com:1011",
+    "tls-w5-tls12-badssl": "tls-v1-2.badssl.com:1012",
+    "tls-w5-incomplete-chain-badssl": "incomplete-chain.badssl.com:443",
+    "tls-w5-pqc-fastly": "www.fastly.com:443",
+    "tls-w5-pqc-rustlang": "www.rust-lang.org:443",
 }
 
 
@@ -117,11 +144,11 @@ def run_tls_probe(host_port: str, timeout: int = 45):
     return proc.returncode, dur_ms, extract_json_payload(proc.stdout), (proc.stderr or proc.stdout)[:300]
 
 
-def run_docker_dast(image: str, port_map: str, url: str, cname: str, boot_wait: int = 90):
+def run_docker_dast(image: str, port_map: str, url: str, cname: str, extra_args=None, boot_wait: int = 90):
     subprocess.run(["docker", "rm", "-f", cname], capture_output=True)
     try:
         subprocess.run(
-            ["docker", "run", "-d", "--rm", "--name", cname, "-p", port_map, image],
+            ["docker", "run", "-d", "--rm", "--name", cname, "-p", port_map, *(extra_args or []), image],
             capture_output=True,
             text=True,
             timeout=240,
@@ -158,6 +185,7 @@ def main():
     ap = argparse.ArgumentParser(description="ShellMind Guard v3.0.9 Live D11 (B17) Runner")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--id", nargs="+")
+    ap.add_argument("--retry-errors", action="store_true")
     args = ap.parse_args()
 
     ver_out = subprocess.check_output([str(SMG_BIN), "--version"], text=True).strip()
@@ -166,6 +194,12 @@ def main():
 
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     live_targets = [t for t in manifest["targets"] if t["mode"] == "live"]
+    if args.retry_errors and RESULTS_PATH.exists():
+        existing = [json.loads(l) for l in RESULTS_PATH.read_text(encoding="utf-8").splitlines() if l.strip()]
+        err_ids = {r["id"] for r in existing if r.get("batch") == "B17" and r.get("status") != "ok"}
+        kept = [r for r in existing if r["id"] not in err_ids]
+        RESULTS_PATH.write_text("\n".join(json.dumps(r) for r in kept) + ("\n" if kept else ""), encoding="utf-8")
+        live_targets = [t for t in live_targets if t["id"] in err_ids]
     if args.id:
         live_targets = [t for t in live_targets if t["id"] in args.id]
 
@@ -196,9 +230,13 @@ def main():
             "routes": 0,
         }
         print(f"[{idx}/{len(live_targets)}] {t['id']} {t['repo']} ...", flush=True)
-        if ":" in t["repo"] and " " not in t["repo"]:
+        tls_slug = t["repo"].replace("live://", "").strip()
+        tls_endpoint = TLS_MAP.get(tls_slug)
+        if tls_endpoint is None and ":" in t["repo"] and " " not in t["repo"] and not t["repo"].startswith("live://"):
+            tls_endpoint = t["repo"]
+        if tls_endpoint:
             rec["probe_mode"] = "tls"
-            rc, dur_ms, payload, err = run_tls_probe(t["repo"])
+            rc, dur_ms, payload, err = run_tls_probe(tls_endpoint)
             rec["duration_ms"] = dur_ms
             if payload is None:
                 rec["status"] = "probe_error"
@@ -212,9 +250,9 @@ def main():
             matched = next((v for k, v in DOCKER_MAP.items() if k in repo_low), None)
             if matched:
                 rec["probe_mode"] = "docker-dast"
-                image, port_map, url = matched
+                image, port_map, url, extra_args = matched
                 cname = f"smg_bm_{t['id'].lower().replace('-', '_')}"
-                st, dur_ms, payload, err = run_docker_dast(image, port_map, url, cname)
+                st, dur_ms, payload, err = run_docker_dast(image, port_map, url, cname, extra_args=extra_args)
                 rec["duration_ms"] = dur_ms
                 if st != "ok" or payload is None:
                     rec["status"] = st

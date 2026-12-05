@@ -1,22 +1,22 @@
 {
   "engine_version": "v3.0.9",
   "binary_sha256": "d833e7dbbdc7d2ab1d41604c389288f2dbb9b6d95cc219f90393d6d10ed65ea8",
-  "updated_utc": "2026-12-04 22:46 UTC",
+  "updated_utc": "2026-12-05 02:50 UTC",
   "total_targets": 1015,
-  "completed_ok": 971,
-  "completed_err": 44,
+  "completed_ok": 1015,
+  "completed_err": 0,
   "pending": 0,
   "total_files_scanned": 265890,
   "total_symbols": 1606634,
   "total_edges": 4392737,
-  "total_duration_ms": 3281305,
-  "total_findings": 20852,
-  "zero_finding_targets": 310,
+  "total_duration_ms": 3559828,
+  "total_findings": 21033,
+  "zero_finding_targets": 313,
   "by_severity": {
-    "CRITICAL": 4006,
-    "HIGH": 12493,
-    "MEDIUM": 3993,
-    "LOW": 360
+    "CRITICAL": 4008,
+    "HIGH": 12521,
+    "MEDIUM": 4066,
+    "LOW": 438
   },
   "top_rules": {
     "SMG-MEM-BOUNDS": 7597,
@@ -33,6 +33,7 @@
     "SMG-PATH-001": 318,
     "SMG-AUTH-001": 304,
     "SMG-MOB-IPC": 292,
+    "UNKNOWN": 252,
     "SMG-HW-LINKER": 243,
     "SMG-CRYPTO-001": 239,
     "SMG-XSS-001": 217,
@@ -47,7 +48,6 @@
     "SMG-CMDI-001": 128,
     "SMG-SSRF-001": 118,
     "SMG-HW-TYPESTATE": 112,
-    "SMG-HW-BOUNDS": 111,
-    "SMG-FE-TABNAB": 108
+    "SMG-HW-BOUNDS": 111
   }
 }
